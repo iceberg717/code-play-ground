@@ -1,0 +1,16 @@
+research_task:
+  name: research_task   
+  description: >
+    Research the topic: {topic}.
+    Provide key points, facts, and insights.
+  expected_output: >
+    Bullet points with useful insights.
+  agent: researcher
+
+writing_task:
+  name: writing_task   
+  description: >
+    Write a blog on the topic: {topic} using the research provided.
+  expected_output: >
+    A clear, engaging blog with introduction, body, and conclusion (~150 words)
+  agent: writer
