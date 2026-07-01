@@ -1,0 +1,14 @@
+{
+  "Simple C++ Boilerplate": {
+    "prefix": "cppboil",
+    "body": [
+      "#include<bits/stdc++.h>",
+      "using namespace std;",
+      "int main(){",
+      "    ",
+      "    return 0;",
+      "}"
+    ],
+    "description": "Basic C++ boilerplate with iostream"
+  }
+}
