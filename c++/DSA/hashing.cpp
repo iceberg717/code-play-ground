@@ -60,6 +60,23 @@ int hash_using_map(){
         cout << number<< "-" << mpp[number] << endl;
     }
 }
+int character_hash_using_map(){
+    string s;
+    cin >> s;
+    
+    map <char,int> m;
+    for(char ch : s){
+        m[ch]++;
+    }
+    int q;
+    cin >> q;
+    while(q--){
+        char c;
+        cin >> c;
+        cout << m[c]<< endl;
+    }
+
+}
 int main(){
-    hash_using_map();
+    character_hash_using_map();
 }
