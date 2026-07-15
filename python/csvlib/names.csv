@@ -1,0 +1,8 @@
+UserID,FirstName,LastName,Email,Age,Country,Status
+USR_01,Liam,Smith,liam.smith@example.com,28,United States,Active
+USR_02,Olivia,Jones,olivia.j@example.com,34,Canada,Active
+USR_03,Noah,Miller,noah.m@example.com,22,United Kingdom,Pending
+USR_04,Emma,Davis,emma.davis@example.com,41,Australia,Inactive
+USR_05,Oliver,Garcia,oliver.g@example.com,31,Spain,Active
+
+
