@@ -1,0 +1,4 @@
+import random
+for i in range(4534593,453459345789789):
+    a = random.randrange(67367,3749837486)  
+    print (f"{i}*{a} ->> {i*a}")

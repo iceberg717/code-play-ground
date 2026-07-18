@@ -8,7 +8,6 @@ Invalid log entry: missing timestamp here.
 [2026-07-16 03:05:59] LOG_LEVEL=CRITICAL :: Database connection dropped! URL: mysql://db_admin:P@$$w0rd123@172.16.254.1:3306/production_db.
 [16/Jul/2026:03:10:22 +0000] "GET /api/v1/users/USR_10321/profile HTTP/1.1" 200 4522 "https://referrer.com" "Mozilla/5.0"
 [2026-07-16 03:15:00] LOG_LEVEL=DEBUG :: Query trace: SELECT * FROM users WHERE active = 1 AND phone IN ('+1 (555) 019-2834', '022-4918-2231', '+91 98765 43210');
-
 """
 p = re.compile(r'')
 matches = p.finditer(text_to_search)
