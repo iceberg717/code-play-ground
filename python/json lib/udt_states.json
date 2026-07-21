@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "state": "Andhra Pradesh",
+    "capital": "Amaravati",
+    "population": "49,577,103"
+  },
+  {
+    "id": 2,
+    "state": "Arunachal Pradesh",
+    "capital": "Itanagar",
+    "population": "1,383,727"
+  },
+  {
+    "id": 3,
+    "state": "Assam",
+    "capital": "Dispur",
+    "population": "31,205,576"
+  },
+  {
+    "id": 4,
+    "state": "Bihar",
+    "capital": "Patna",
+    "population": "104,099,452"
+  },
+  {
+    "id": 5,
+    "state": "Chhattisgarh",
+    "capital": "Raipur",
+    "population": "25,545,198"
+  }
+]

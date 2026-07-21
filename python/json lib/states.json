@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "state": "Andhra Pradesh",
+    "capital": "Amaravati",
+    "population": "49,577,103",
+    "official_language": "Telugu"
+  },
+  {
+    "id": 2,
+    "state": "Arunachal Pradesh",
+    "capital": "Itanagar",
+    "population": "1,383,727",
+    "official_language": "English"
+  },
+  {
+    "id": 3,
+    "state": "Assam",
+    "capital": "Dispur",
+    "population": "31,205,576",
+    "official_language": "Assamese"
+  },
+  {
+    "id": 4,
+    "state": "Bihar",
+    "capital": "Patna",
+    "population": "104,099,452",
+    "official_language": "Hindi"
+  },
+  {
+    "id": 5,
+    "state": "Chhattisgarh",
+    "capital": "Raipur",
+    "population": "25,545,198",
+    "official_language": "Hindi"
+  }
+]
