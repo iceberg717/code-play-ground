@@ -1,8 +1,3 @@
-UserID,FirstName,LastName,Email,Age,Country,Status
-USR_01,Liam,Smith,liam.smith@example.com,28,United States,Active
-USR_02,Olivia,Jones,olivia.j@example.com,34,Canada,Active
-USR_03,Noah,Miller,noah.m@example.com,22,United Kingdom,Pending
-USR_04,Emma,Davis,emma.davis@example.com,41,Australia,Inactive
-USR_05,Oliver,Garcia,oliver.g@example.com,31,Spain,Active
-
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:bf109ef01fef5746e0a43507403f268d085fae274f663fe1f6eaa4b081237efb
+size 361
