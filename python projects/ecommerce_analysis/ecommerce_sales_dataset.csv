@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Product_Category,Product_Name,Price_Per_Unit,Quantity,Region,Payment_Method
+10001,2025-01-01 01:47:44,Beauty,Shampoo,9.43,1,Asia-Pacific,UPI
+10002,2025-01-01 06:00:50,Sports & Outdoors,Backpack,52.65,1,Latin America,Debit Card
+10003,2025-01-01 13:49:28,Home & Kitchen,Vacuum Cleaner,235.59,1,North America,Credit Card
+10004,2025-01-02 12:32:42,Sports & Outdoors,Water Bottle,25.42,2,Europe,Debit Card
+10005,2025-01-02 15:55:04,Sports & Outdoors,Water Bottle,11.38,2,Europe,Debit Card
+10006,2025-01-02 17:50:53,Clothing,Hoodie,54.46,4,Europe,UPI
+10007,2025-01-02 23:34:37,Home & Kitchen,Coffee Maker,169.58,4,Latin America,UPI
+10008,2025-01-03 04:51:25,Home & Kitchen,Coffee Maker,55.85,4,Asia-Pacific,Debit Card
+10009,2025-01-03 05:55:52,Home & Kitchen,Vacuum Cleaner,116.41,2,Europe,UPI
+10010,2025-01-03 16:16:54,Sports & Outdoors,Backpack,29.36,2,Asia-Pacific,PayPal
+10011,2025-01-03 21:30:31,Beauty,Lipstick,18.3,4,Europe,UPI
+10012,2025-01-04 03:42:24,Home & Kitchen,Air Fryer,113.21,4,Europe,UPI
+10013,2025-01-04 10:39:02,Sports & Outdoors,Running Shoes,77.24,5,Latin America,UPI
+10014,2025-01-05 04:05:06,Clothing,Socks,8.35,4,North America,UPI
+10015,2025-01-05 09:55:25,Beauty,Shampoo,19.03,5,Latin America,Credit Card
+10016,2025-01-05 19:44:50,Clothing,Jeans,46.67,3,Europe,Credit Card
+10017,2025-01-05 20:54:48,Beauty,Shampoo,15.52,2,Europe,Credit Card
+10018,2025-01-05 20:56:33,Sports & Outdoors,Dumbbells,70.76,4,North America,Debit Card
+10019,2025-01-06 04:56:53,Electronics,Laptop,980.84,2,Asia-Pacific,Debit Card
+10020,2025-01-06 06:30:33,Beauty,Perfume,78.92,2,Asia-Pacific,PayPal
+10021,2025-01-06 17:50:32,Clothing,Hoodie,26.31,2,Europe,Credit Card
+10022,2025-01-07 04:30:33,Sports & Outdoors,Dumbbells,27.75,3,Asia-Pacific,Debit Card
+10023,2025-01-07 10:23:59,Beauty,Lipstick,22.46,1,Europe,UPI
+10024,2025-01-07 23:32:31,Electronics,Bluetooth Speaker,111.48,4,North America,UPI
+10025,2025-01-08 02:35:01,Electronics,Smartphone,845.57,1,North America,Credit Card
+10026,2025-01-09 11:13:56,Home & Kitchen,Air Fryer,116.9,1,Europe,PayPal
+10027,2025-01-10 19:23:25,Home & Kitchen,Desk Lamp,21.38,1,North America,PayPal
+10028,2025-01-11 04:33:52,Clothing,T-Shirt,16.09,2,Latin America,UPI
+10029,2025-01-11 10:41:13,Beauty,Shampoo,14.43,5,Latin America,PayPal
+10030,2025-01-12 02:12:59,Beauty,Shampoo,13.8,2,North America,Credit Card
+10031,2025-01-12 03:39:04,Home & Kitchen,Desk Lamp,31.05,2,Europe,UPI
+10032,2025-01-12 06:51:52,Beauty,Lipstick,17.49,1,Europe,Debit Card
+10033,2025-01-12 07:55:35,Beauty,Face Wash,11.37,2,North America,Debit Card
+10034,2025-01-12 14:20:21,Electronics,Wireless Headphones,84.08,1,Asia-Pacific,PayPal
+10035,2025-01-12 14:45:10,Home & Kitchen,Air Fryer,91.44,5,Latin America,UPI
+10036,2025-01-12 16:05:14,Sports & Outdoors,Running Shoes,98.12,4,Asia-Pacific,UPI
+10037,2025-01-12 21:54:02,Home & Kitchen,Vacuum Cleaner,183.85,1,Europe,Debit Card
+10038,2025-01-13 23:08:33,Sports & Outdoors,Dumbbells,23.61,5,Europe,UPI
+10039,2025-01-13 23:20:03,Electronics,Wireless Headphones,135.19,4,Asia-Pacific,UPI
+10040,2025-01-14 10:32:20,Clothing,Jeans,56.72,3,North America,UPI
+10041,2025-01-14 19:31:42,Beauty,Lipstick,20.02,1,Asia-Pacific,PayPal
+10042,2025-01-15 10:52:29,Electronics,Wireless Headphones,72.6,1,Asia-Pacific,UPI
+10043,2025-01-15 11:41:01,Beauty,Lipstick,18.36,3,Latin America,Credit Card
+10044,2025-01-15 21:16:28,Clothing,Hoodie,39.93,3,Latin America,PayPal
+10045,2025-01-16 03:22:46,Clothing,Jeans,74.87,1,Asia-Pacific,UPI
+10046,2025-01-16 09:23:05,Electronics,Laptop,908.73,3,Asia-Pacific,UPI
+10047,2025-01-16 18:06:52,Clothing,Sneakers,108.79,2,Europe,Credit Card
+10048,2025-01-16 18:28:36,Sports & Outdoors,Running Shoes,79.68,4,Latin America,PayPal
+10049,2025-01-16 23:48:30,Clothing,T-Shirt,17.11,4,Latin America,Debit Card
+10050,2025-01-17 06:16:02,Beauty,Perfume,82.91,4,Europe,Debit Card
+10051,2025-01-17 08:46:07,Beauty,Lipstick,30.0,2,North America,PayPal
+10052,2025-01-17 09:39:18,Beauty,Perfume,111.56,3,Latin America,UPI
+10053,2025-01-17 13:57:52,Beauty,Shampoo,11.33,5,Latin America,UPI
+10054,2025-01-17 23:33:37,Sports & Outdoors,Water Bottle,26.11,3,North America,Debit Card
+10055,2025-01-17 23:34:16,Home & Kitchen,Air Fryer,146.64,1,Latin America,Debit Card
+10056,2025-01-18 05:29:03,Electronics,Smart Watch,267.02,4,Latin America,Debit Card
+10057,2025-01-19 08:59:02,Beauty,Face Wash,11.47,3,North America,Credit Card
+10058,2025-01-19 12:38:40,Clothing,Jeans,30.65,5,North America,Debit Card
+10059,2025-01-19 15:48:39,Beauty,Lipstick,15.2,1,Asia-Pacific,Credit Card
+10060,2025-01-19 19:26:39,Clothing,Hoodie,,2,Europe,PayPal
+10061,2025-01-19 20:40:18,Clothing,Hoodie,,2,Europe,UPI
+10062,2025-01-20 00:24:43,Beauty,Shampoo,17.86,5,North America,Debit Card
+10063,2025-01-20 10:12:12,Sports & Outdoors,Yoga Mat,35.44,1,North America,UPI
+10064,2025-01-20 21:22:42,Clothing,Sneakers,73.51,4,Latin America,UPI
+10065,2025-01-21 11:33:37,Clothing,Jeans,48.15,3,Asia-Pacific,Debit Card
+10066,2025-01-21 20:32:31,Beauty,Shampoo,19.63,1,Asia-Pacific,Debit Card
+10067,2025-01-22 12:46:11,Clothing,Socks,9.09,2,North America,PayPal
+10068,2025-01-22 13:07:43,Clothing,T-Shirt,22.03,5,Latin America,Credit Card
+10069,2025-01-22 17:36:19,Beauty,Shampoo,11.07,5,Latin America,Credit Card
+10070,2025-01-23 00:38:44,Beauty,Moisturizer,41.73,3,Europe,UPI
+10071,2025-01-23 04:26:36,Electronics,Smartphone,907.06,5,Europe,Debit Card
+10072,2025-01-23 07:39:16,Sports & Outdoors,Dumbbells,69.2,5,Latin America,PayPal
+10073,2025-01-23 09:42:52,Sports & Outdoors,Yoga Mat,27.12,1,Europe,PayPal
+10074,2025-01-24 10:05:53,Clothing,T-Shirt,18.18,4,North America,PayPal
+10075,2025-01-24 11:42:21,Sports & Outdoors,Water Bottle,22.67,3,Latin America,PayPal
+10076,2025-01-24 19:36:37,Clothing,T-Shirt,15.21,1,Europe,PayPal
+10077,2025-01-25 00:44:19,Electronics,Wireless Headphones,128.56,4,Asia-Pacific,Credit Card
+10078,2025-01-25 06:20:19,Beauty,Moisturizer,33.4,1,Latin America,Credit Card
+10079,2025-01-25 06:58:49,Beauty,Face Wash,14.6,1,Latin America,Credit Card
+10080,2025-01-26 02:07:06,Beauty,Face Wash,7.2,5,Asia-Pacific,Debit Card
+10081,2025-01-26 05:35:39,Sports & Outdoors,Water Bottle,20.59,4,North America,UPI
+10082,2025-01-26 06:58:52,Electronics,Laptop,1076.52,3,Asia-Pacific,PayPal
+10083,2025-01-26 14:12:10,Sports & Outdoors,Water Bottle,,3,Latin America,Debit Card
+10084,2025-01-27 22:40:33,Sports & Outdoors,Yoga Mat,27.44,4,North America,PayPal
+10085,2025-01-28 08:53:45,Electronics,Smart Watch,151.61,5,Europe,Credit Card
+10086,2025-01-28 17:44:00,Electronics,Laptop,640.02,2,Europe,Debit Card
+10087,2025-01-28 19:15:10,Electronics,Wireless Headphones,229.0,1,Europe,Credit Card
+10088,2025-01-29 01:02:32,Electronics,Wireless Headphones,165.46,5,Latin America,PayPal
+10089,2025-01-29 01:54:22,Beauty,Shampoo,16.86,4,Asia-Pacific,PayPal
+10090,2025-01-29 03:10:30,Home & Kitchen,Vacuum Cleaner,118.58,1,North America,UPI
+10091,2025-01-29 05:06:27,Home & Kitchen,Vacuum Cleaner,264.38,3,Europe,PayPal
+10092,2025-01-29 12:53:16,Electronics,Bluetooth Speaker,58.31,2,North America,Credit Card
+10093,2025-01-29 13:08:31,Home & Kitchen,Blender,52.43,3,Latin America,PayPal
+10094,2025-01-29 19:09:04,Home & Kitchen,Blender,35.81,4,Europe,UPI
+10095,2025-01-30 00:42:44,Electronics,Wireless Headphones,78.72,1,Latin America,UPI
+10096,2025-01-30 01:30:19,Home & Kitchen,Vacuum Cleaner,212.69,4,Asia-Pacific,Credit Card
+10097,2025-01-30 17:21:41,Sports & Outdoors,Water Bottle,11.36,1,Latin America,Debit Card
+10098,2025-01-30 23:57:02,Clothing,Hoodie,36.55,5,Latin America,PayPal
+10099,2025-02-01 07:30:21,Clothing,Sneakers,100.33,2,Asia-Pacific,UPI
+10100,2025-02-01 16:39:44,Electronics,Wireless Headphones,239.35,5,North America,PayPal
+10101,2025-02-01 18:24:46,Beauty,Face Wash,12.32,5,Asia-Pacific,PayPal
+10102,2025-02-01 20:38:10,Electronics,Laptop,531.18,4,Asia-Pacific,Debit Card
+10103,2025-02-02 07:42:17,Beauty,Shampoo,10.27,2,Latin America,UPI
+10104,2025-02-02 08:25:26,Clothing,Sneakers,53.6,1,North America,PayPal
+10105,2025-02-02 17:29:14,Electronics,Wireless Headphones,165.34,1,Europe,UPI
+10106,2025-02-03 17:14:53,Sports & Outdoors,Water Bottle,22.47,3,Asia-Pacific,Credit Card
+10107,2025-02-03 21:33:05,Home & Kitchen,Blender,31.93,1,North America,Credit Card
+10108,2025-02-04 16:17:24,Beauty,Lipstick,18.79,4,Asia-Pacific,PayPal
+10109,2025-02-06 05:00:11,Home & Kitchen,Coffee Maker,109.37,5,Asia-Pacific,UPI
+10110,2025-02-06 10:24:47,Home & Kitchen,Air Fryer,113.85,5,Asia-Pacific,PayPal
+10111,2025-02-07 05:31:02,Electronics,Smartphone,472.24,5,Asia-Pacific,UPI
+10112,2025-02-07 09:26:26,Home & Kitchen,Air Fryer,67.0,2,Latin America,UPI
+10113,2025-02-08 00:08:57,Sports & Outdoors,Backpack,49.31,1,North America,Debit Card
+10114,2025-02-08 02:26:27,Home & Kitchen,Blender,31.7,4,North America,Debit Card
+10115,2025-02-08 03:29:44,Electronics,Bluetooth Speaker,29.16,2,North America,Debit Card
+10116,2025-02-08 06:01:00,Sports & Outdoors,Dumbbells,72.92,3,Asia-Pacific,PayPal
+10117,2025-02-08 12:56:22,Clothing,T-Shirt,33.86,4,Latin America,Debit Card
+10118,2025-02-09 08:50:47,Home & Kitchen,Coffee Maker,65.92,4,Asia-Pacific,Debit Card
+10119,2025-02-09 08:51:01,Electronics,Wireless Headphones,193.77,4,Asia-Pacific,Credit Card
+10120,2025-02-11 21:57:00,Clothing,Socks,12.59,5,North America,UPI
+10121,2025-02-12 04:04:48,Clothing,Socks,11.92,4,Asia-Pacific,UPI
+10122,2025-02-12 09:14:57,Beauty,Lipstick,32.58,1,Europe,Debit Card
+10123,2025-02-12 20:29:50,Sports & Outdoors,Backpack,32.74,4,Asia-Pacific,UPI
+10124,2025-02-13 01:06:34,Home & Kitchen,Blender,28.35,5,Europe,Credit Card
+10125,2025-02-13 06:44:29,Electronics,Laptop,539.43,4,Asia-Pacific,Credit Card
+10126,2025-02-13 07:41:58,Beauty,Moisturizer,35.59,3,Latin America,Debit Card
+10127,2025-02-13 23:46:00,Sports & Outdoors,Yoga Mat,19.51,3,Latin America,Credit Card
+10128,2025-02-14 11:52:08,Beauty,Face Wash,12.21,5,North America,UPI
+10129,2025-02-14 23:36:53,Sports & Outdoors,Running Shoes,107.14,1,Asia-Pacific,PayPal
+10130,2025-02-15 14:20:25,Sports & Outdoors,Dumbbells,70.84,1,Europe,UPI
+10131,2025-02-16 04:50:18,Home & Kitchen,Blender,52.41,2,Europe,PayPal
+10132,2025-02-16 10:00:42,Sports & Outdoors,Running Shoes,85.31,5,Asia-Pacific,Debit Card
+10133,2025-02-16 14:39:47,Beauty,Shampoo,19.82,4,Europe,PayPal
+10134,2025-02-16 16:18:43,Sports & Outdoors,Water Bottle,20.45,5,Latin America,Credit Card
+10135,2025-02-16 19:02:22,Home & Kitchen,Coffee Maker,131.02,2,Europe,UPI
+10136,2025-02-16 21:42:59,Home & Kitchen,Air Fryer,110.46,5,North America,PayPal
+10137,2025-02-17 20:30:08,Beauty,Face Wash,7.85,5,Latin America,UPI
+10138,2025-02-18 19:20:03,Clothing,Socks,10.3,2,Latin America,Debit Card
+10139,2025-02-19 17:38:04,Clothing,Jeans,66.24,1,Latin America,Debit Card
+10140,2025-02-20 23:38:33,Sports & Outdoors,Backpack,45.03,4,Asia-Pacific,Credit Card
+10141,2025-02-21 01:48:23,Electronics,Smartphone,676.34,2,Asia-Pacific,Debit Card
+10142,2025-02-21 10:41:50,Sports & Outdoors,Yoga Mat,,3,Latin America,PayPal
+10143,2025-02-22 05:40:07,Beauty,Lipstick,32.15,1,Asia-Pacific,Debit Card
+10144,2025-02-22 19:32:47,Beauty,Moisturizer,45.68,3,Europe,Credit Card
+10145,2025-02-23 03:34:47,Beauty,Moisturizer,15.85,1,Asia-Pacific,UPI
+10146,2025-02-23 18:21:29,Beauty,Moisturizer,49.66,4,Asia-Pacific,UPI
+10147,2025-02-23 20:15:24,Beauty,Perfume,110.6,4,Latin America,Debit Card
+10148,2025-02-24 13:33:06,Home & Kitchen,Vacuum Cleaner,164.47,5,North America,PayPal
+10149,2025-02-25 10:52:44,Clothing,Hoodie,27.8,3,North America,Credit Card
+10150,2025-02-25 12:45:27,Beauty,Shampoo,8.74,1,North America,PayPal
+10151,2025-02-26 11:58:59,Electronics,Smartphone,580.95,4,Europe,Credit Card
+10152,2025-02-27 01:01:16,Electronics,Bluetooth Speaker,67.98,2,Asia-Pacific,Debit Card
+10153,2025-02-27 08:03:19,Electronics,Smart Watch,346.02,4,North America,Credit Card
+10154,2025-02-27 21:40:28,Electronics,Laptop,591.7,2,Latin America,Credit Card
+10155,2025-02-28 10:47:38,Home & Kitchen,Desk Lamp,37.13,1,North America,Debit Card
+10156,2025-02-28 15:20:47,Electronics,Smartphone,377.22,4,North America,PayPal
+10157,2025-02-28 16:22:01,Beauty,Moisturizer,25.37,4,Asia-Pacific,Debit Card
+10158,2025-02-28 21:28:59,Sports & Outdoors,Running Shoes,48.58,1,Asia-Pacific,Credit Card
+10159,2025-02-28 22:49:48,Electronics,Smartphone,936.33,4,Asia-Pacific,Debit Card
+10160,2025-03-01 05:09:36,Home & Kitchen,Coffee Maker,55.33,2,Europe,Credit Card
+10161,2025-03-01 06:40:32,Home & Kitchen,Coffee Maker,135.15,4,Europe,Debit Card
+10162,2025-03-01 09:06:58,Electronics,Smart Watch,339.1,3,North America,UPI
+10163,2025-03-01 19:22:53,Sports & Outdoors,Running Shoes,111.84,5,Asia-Pacific,UPI
+10164,2025-03-01 20:54:46,Electronics,Wireless Headphones,163.6,2,North America,Debit Card
+10165,2025-03-02 23:12:08,Home & Kitchen,Air Fryer,141.34,3,Latin America,PayPal
+10166,2025-03-03 01:46:16,Clothing,Jeans,38.35,1,Latin America,Credit Card
+10167,2025-03-04 00:44:22,Beauty,Shampoo,8.91,2,Asia-Pacific,UPI
+10168,2025-03-04 01:59:58,Home & Kitchen,Desk Lamp,40.13,5,Asia-Pacific,PayPal
+10169,2025-03-04 03:28:57,Electronics,Bluetooth Speaker,103.06,5,Latin America,Credit Card
+10170,2025-03-04 23:23:59,Beauty,Moisturizer,16.64,1,Asia-Pacific,UPI
+10171,2025-03-05 05:23:30,Electronics,Smartphone,454.12,1,Europe,UPI
+10172,2025-03-05 13:49:12,Electronics,Smartphone,969.13,2,Europe,Debit Card
+10173,2025-03-06 09:10:32,Clothing,Socks,,4,Asia-Pacific,Credit Card
+10174,2025-03-06 14:37:46,Beauty,Lipstick,22.96,1,Latin America,PayPal
+10175,2025-03-07 03:29:33,Beauty,Shampoo,21.93,4,North America,PayPal
+10176,2025-03-09 00:23:53,Clothing,Socks,7.6,3,Asia-Pacific,PayPal
+10177,2025-03-09 14:09:01,Home & Kitchen,Air Fryer,128.24,5,Asia-Pacific,Credit Card
+10178,2025-03-09 19:10:46,Electronics,Smartphone,407.57,4,North America,PayPal
+10179,2025-03-10 01:35:26,Sports & Outdoors,Dumbbells,32.34,5,Asia-Pacific,PayPal
+10180,2025-03-10 09:15:53,Electronics,Bluetooth Speaker,73.7,4,North America,PayPal
+10181,2025-03-10 14:59:51,Electronics,Smartphone,925.55,3,Latin America,Debit Card
+10182,2025-03-10 18:44:14,Home & Kitchen,Vacuum Cleaner,100.13,1,Europe,Debit Card
+10183,2025-03-11 05:49:07,Electronics,Smartphone,573.43,3,Latin America,Credit Card
+10184,2025-03-11 06:02:39,Clothing,Hoodie,30.18,1,Europe,Credit Card
+10185,2025-03-11 11:13:44,Clothing,T-Shirt,13.02,1,North America,PayPal
+10186,2025-03-11 23:10:01,Beauty,Moisturizer,45.17,5,Europe,Debit Card
+10187,2025-03-12 08:07:14,Sports & Outdoors,Yoga Mat,23.23,3,Latin America,UPI
+10188,2025-03-12 17:27:25,Electronics,Smartphone,685.05,4,Europe,UPI
+10189,2025-03-13 11:15:43,Electronics,Wireless Headphones,99.09,3,North America,PayPal
+10190,2025-03-14 01:55:40,Home & Kitchen,Desk Lamp,26.18,5,Europe,PayPal
+10191,2025-03-14 03:46:48,Clothing,Hoodie,53.94,1,Asia-Pacific,Debit Card
+10192,2025-03-14 15:38:40,Sports & Outdoors,Water Bottle,20.65,5,Latin America,Debit Card
+10193,2025-03-14 16:48:48,Beauty,Face Wash,9.42,2,Asia-Pacific,Debit Card
+10194,2025-03-14 21:10:42,Clothing,Socks,13.94,2,North America,Credit Card
+10195,2025-03-15 05:29:41,Beauty,Face Wash,16.36,4,Europe,Credit Card
+10196,2025-03-15 07:09:21,Home & Kitchen,Vacuum Cleaner,185.73,5,Asia-Pacific,PayPal
+10197,2025-03-15 09:54:29,Home & Kitchen,Vacuum Cleaner,279.43,4,Asia-Pacific,Credit Card
+10198,2025-03-15 18:54:07,Electronics,Wireless Headphones,113.04,4,Europe,Debit Card
+10199,2025-03-16 06:31:55,Sports & Outdoors,Water Bottle,20.88,2,Europe,Debit Card
+10200,2025-03-16 11:36:29,Beauty,Face Wash,9.94,4,Latin America,Credit Card
+10201,2025-03-17 00:18:13,Clothing,Hoodie,59.73,2,Asia-Pacific,UPI
+10202,2025-03-17 07:55:26,Home & Kitchen,Desk Lamp,40.52,1,Asia-Pacific,PayPal
+10203,2025-03-17 23:01:05,Electronics,Wireless Headphones,73.68,5,North America,UPI
+10204,2025-03-18 10:59:09,Electronics,Bluetooth Speaker,103.7,4,Latin America,PayPal
+10205,2025-03-18 16:48:44,Beauty,Lipstick,33.25,2,North America,UPI
+10206,2025-03-21 04:17:03,Home & Kitchen,Desk Lamp,33.56,3,Asia-Pacific,Credit Card
+10207,2025-03-21 08:36:44,Sports & Outdoors,Backpack,30.55,4,North America,PayPal
+10208,2025-03-21 08:40:25,Home & Kitchen,Air Fryer,146.52,1,Asia-Pacific,PayPal
+10209,2025-03-22 04:58:29,Beauty,Lipstick,10.73,1,Asia-Pacific,PayPal
+10210,2025-03-22 06:06:06,Beauty,Moisturizer,19.51,3,North America,Debit Card
+10211,2025-03-22 08:24:23,Home & Kitchen,Air Fryer,80.58,2,North America,Debit Card
+10212,2025-03-22 22:59:51,Beauty,Moisturizer,43.63,4,Europe,UPI
+10213,2025-03-23 05:25:55,Home & Kitchen,Vacuum Cleaner,191.64,2,Europe,Credit Card
+10214,2025-03-23 17:05:03,Clothing,Jeans,44.35,1,Europe,Debit Card
+10215,2025-03-24 07:44:06,Home & Kitchen,Air Fryer,148.31,2,Asia-Pacific,PayPal
+10216,2025-03-24 10:16:22,Home & Kitchen,Coffee Maker,56.22,1,North America,Debit Card
+10217,2025-03-24 22:34:25,Beauty,Moisturizer,37.19,2,Latin America,Credit Card
+10218,2025-03-25 02:16:31,Beauty,Face Wash,15.58,3,Asia-Pacific,Debit Card
+10219,2025-03-25 08:04:22,Electronics,Wireless Headphones,199.82,5,Latin America,PayPal
+10220,2025-03-25 12:16:49,Electronics,Laptop,932.24,3,North America,UPI
+10221,2025-03-26 07:09:37,Clothing,Jeans,47.09,3,Asia-Pacific,PayPal
+10222,2025-03-26 07:43:07,Electronics,Smart Watch,144.87,5,Latin America,Credit Card
+10223,2025-03-27 02:05:48,Home & Kitchen,Vacuum Cleaner,102.55,5,Latin America,UPI
+10224,2025-03-27 04:10:55,Beauty,Shampoo,10.43,4,Europe,Debit Card
+10225,2025-03-27 21:31:13,Electronics,Smart Watch,116.96,4,Europe,Debit Card
+10226,2025-03-27 21:43:55,Electronics,Wireless Headphones,74.94,3,Europe,Debit Card
+10227,2025-03-28 09:05:31,Clothing,Sneakers,54.71,3,Asia-Pacific,UPI
+10228,2025-03-28 17:58:15,Clothing,Jeans,53.68,1,North America,PayPal
+10229,2025-03-29 07:04:02,Home & Kitchen,Blender,29.86,1,North America,UPI
+10230,2025-03-29 10:18:45,Beauty,Moisturizer,45.5,4,Europe,UPI
+10231,2025-03-29 11:11:05,Clothing,Socks,9.46,4,Europe,Credit Card
+10232,2025-03-29 13:39:51,Electronics,Wireless Headphones,67.32,1,Europe,UPI
+10233,2025-03-29 17:50:02,Beauty,Face Wash,11.22,1,Latin America,Debit Card
+10234,2025-03-29 19:46:13,Beauty,Face Wash,7.24,2,Europe,PayPal
+10235,2025-03-30 03:14:56,Electronics,Wireless Headphones,93.03,2,Latin America,PayPal
+10236,2025-03-30 12:33:12,Clothing,Jeans,37.95,1,North America,PayPal
+10237,2025-03-30 23:53:25,Electronics,Laptop,1497.12,2,Asia-Pacific,Debit Card
+10238,2025-03-31 00:28:52,Beauty,Lipstick,12.55,5,Asia-Pacific,Debit Card
+10239,2025-03-31 07:57:01,Sports & Outdoors,Yoga Mat,19.09,4,Asia-Pacific,Debit Card
+10240,2025-03-31 09:52:46,Sports & Outdoors,Running Shoes,103.96,4,Asia-Pacific,Debit Card
+10241,2025-03-31 10:06:16,Home & Kitchen,Desk Lamp,40.2,1,Latin America,Debit Card
+10242,2025-03-31 23:57:52,Electronics,Smart Watch,263.63,3,Latin America,UPI
+10243,2025-04-01 11:09:44,Electronics,Wireless Headphones,222.29,1,Europe,Debit Card
+10244,2025-04-01 17:29:01,Home & Kitchen,Desk Lamp,15.94,2,Latin America,Debit Card
+10245,2025-04-01 22:46:37,Home & Kitchen,Vacuum Cleaner,287.6,3,Europe,Debit Card
+10246,2025-04-02 12:29:46,Home & Kitchen,Vacuum Cleaner,220.48,2,Europe,Debit Card
+10247,2025-04-03 00:00:38,Beauty,Perfume,65.57,5,Asia-Pacific,PayPal
+10248,2025-04-03 19:16:45,Electronics,Wireless Headphones,105.51,2,Latin America,Debit Card
+10249,2025-04-04 05:21:55,Beauty,Moisturizer,46.29,5,Latin America,UPI
+10250,2025-04-04 15:36:03,Home & Kitchen,Blender,38.85,5,Europe,UPI
+10251,2025-04-04 21:06:24,Electronics,Smartphone,755.52,2,Europe,UPI
+10252,2025-04-05 03:49:00,Beauty,Shampoo,15.88,2,North America,Credit Card
+10253,2025-04-05 05:16:34,Beauty,Shampoo,14.62,5,North America,PayPal
+10254,2025-04-05 12:02:42,Home & Kitchen,Desk Lamp,20.57,3,Europe,Debit Card
+10255,2025-04-05 14:59:36,Electronics,Smartphone,363.72,5,North America,Credit Card
+10256,2025-04-06 00:25:17,Home & Kitchen,Air Fryer,136.03,4,North America,Debit Card
+10257,2025-04-06 05:24:49,Electronics,Smart Watch,104.47,5,Europe,Credit Card
+10258,2025-04-06 05:45:36,Sports & Outdoors,Running Shoes,56.16,3,Europe,Credit Card
+10259,2025-04-06 10:44:33,Clothing,Socks,14.12,4,Latin America,UPI
+10260,2025-04-07 00:25:53,Clothing,Jeans,60.83,1,Europe,UPI
+10261,2025-04-07 15:46:24,Clothing,T-Shirt,12.03,1,Europe,Credit Card
+10262,2025-04-07 20:53:17,Home & Kitchen,Coffee Maker,125.02,3,Asia-Pacific,UPI
+10263,2025-04-08 02:13:43,Sports & Outdoors,Backpack,,5,Latin America,Credit Card
+10264,2025-04-08 16:52:37,Electronics,Smartphone,412.42,2,Latin America,PayPal
+10265,2025-04-08 20:26:04,Beauty,Face Wash,9.96,3,Latin America,UPI
+10266,2025-04-09 03:12:28,Electronics,Wireless Headphones,246.71,4,Asia-Pacific,UPI
+10267,2025-04-09 10:52:57,Beauty,Lipstick,10.29,4,Europe,UPI
+10268,2025-04-09 11:05:50,Electronics,Laptop,1180.46,1,Latin America,PayPal
+10269,2025-04-09 19:00:40,Sports & Outdoors,Water Bottle,19.6,4,Latin America,Credit Card
+10270,2025-04-10 22:35:39,Beauty,Perfume,97.12,3,North America,Debit Card
+10271,2025-04-11 00:49:39,Home & Kitchen,Coffee Maker,173.37,4,Latin America,UPI
+10272,2025-04-11 07:32:06,Electronics,Smartphone,327.69,3,Europe,Credit Card
+10273,2025-04-11 17:50:25,Electronics,Wireless Headphones,62.04,2,Europe,PayPal
+10274,2025-04-11 23:00:56,Beauty,Lipstick,12.57,1,North America,Debit Card
+10275,2025-04-12 03:08:43,Home & Kitchen,Desk Lamp,36.07,4,Latin America,UPI
+10276,2025-04-12 03:24:36,Home & Kitchen,Blender,75.43,3,Latin America,PayPal
+10277,2025-04-12 13:27:01,Sports & Outdoors,Water Bottle,16.53,5,Latin America,PayPal
+10278,2025-04-12 23:19:41,Home & Kitchen,Blender,59.73,1,Asia-Pacific,Debit Card
+10279,2025-04-13 01:12:44,Home & Kitchen,Coffee Maker,89.09,2,Latin America,Credit Card
+10280,2025-04-13 02:25:49,Home & Kitchen,Coffee Maker,155.43,3,Europe,UPI
+10281,2025-04-13 02:40:05,Clothing,Jeans,49.85,2,Europe,UPI
+10282,2025-04-13 18:58:31,Sports & Outdoors,Water Bottle,29.55,2,Asia-Pacific,Credit Card
+10283,2025-04-13 22:25:18,Electronics,Laptop,1189.46,4,Asia-Pacific,Credit Card
+10284,2025-04-14 22:13:39,Beauty,Moisturizer,43.75,4,Latin America,Credit Card
+10285,2025-04-15 01:58:39,Electronics,Laptop,667.48,3,North America,Debit Card
+10286,2025-04-15 02:25:59,Sports & Outdoors,Yoga Mat,38.79,5,Asia-Pacific,Debit Card
+10287,2025-04-15 07:14:58,Beauty,Face Wash,14.77,3,Asia-Pacific,UPI
+10288,2025-04-15 08:17:28,Sports & Outdoors,Yoga Mat,38.41,5,Latin America,Debit Card
+10289,2025-04-16 02:11:00,Home & Kitchen,Coffee Maker,139.27,2,Latin America,PayPal
+10290,2025-04-16 02:29:21,Beauty,Moisturizer,36.89,1,Asia-Pacific,UPI
+10291,2025-04-16 19:53:09,Home & Kitchen,Desk Lamp,,3,North America,Debit Card
+10292,2025-04-16 23:56:13,Electronics,Wireless Headphones,141.72,3,Asia-Pacific,Credit Card
+10293,2025-04-17 05:47:59,Electronics,Wireless Headphones,227.91,5,Latin America,PayPal
+10294,2025-04-17 11:55:52,Beauty,Shampoo,16.36,2,Latin America,Credit Card
+10295,2025-04-17 12:08:54,Beauty,Moisturizer,31.83,2,Asia-Pacific,UPI
+10296,2025-04-17 12:27:49,Sports & Outdoors,Yoga Mat,19.1,5,North America,Credit Card
+10297,2025-04-18 04:21:53,Sports & Outdoors,Dumbbells,59.87,2,Asia-Pacific,Debit Card
+10298,2025-04-18 20:59:43,Home & Kitchen,Desk Lamp,22.41,4,Asia-Pacific,Debit Card
+10299,2025-04-19 18:31:08,Beauty,Face Wash,12.27,1,Latin America,UPI
+10300,2025-04-20 00:24:19,Electronics,Wireless Headphones,86.03,3,North America,Credit Card
+10301,2025-04-20 06:18:18,Sports & Outdoors,Backpack,51.05,1,Europe,UPI
+10302,2025-04-20 09:02:04,Sports & Outdoors,Running Shoes,112.12,3,North America,Credit Card
+10303,2025-04-20 17:47:03,Electronics,Wireless Headphones,73.95,4,Asia-Pacific,PayPal
+10304,2025-04-21 02:11:18,Sports & Outdoors,Water Bottle,23.07,2,Asia-Pacific,Debit Card
+10305,2025-04-21 10:23:19,Home & Kitchen,Vacuum Cleaner,299.19,5,Asia-Pacific,UPI
+10306,2025-04-21 12:59:48,Beauty,Lipstick,22.33,4,North America,PayPal
+10307,2025-04-23 16:00:09,Electronics,Smart Watch,149.89,1,Latin America,PayPal
+10308,2025-04-23 21:54:32,Beauty,Perfume,61.54,5,Asia-Pacific,UPI
+10309,2025-04-23 22:42:59,Sports & Outdoors,Yoga Mat,36.01,2,Asia-Pacific,UPI
+10310,2025-04-24 11:41:41,Sports & Outdoors,Yoga Mat,36.71,4,North America,PayPal
+10311,2025-04-24 19:56:43,Electronics,Laptop,1242.71,5,Europe,Credit Card
+10312,2025-04-24 20:11:55,Home & Kitchen,Desk Lamp,33.86,4,Europe,PayPal
+10313,2025-04-25 06:18:30,Clothing,Sneakers,75.97,4,Latin America,UPI
+10314,2025-04-25 08:08:37,Electronics,Smart Watch,226.21,2,Latin America,PayPal
+10315,2025-04-26 01:34:59,Clothing,Jeans,73.35,3,Asia-Pacific,Credit Card
+10316,2025-04-26 11:40:34,Clothing,T-Shirt,22.09,5,North America,Debit Card
+10317,2025-04-27 00:07:12,Home & Kitchen,Vacuum Cleaner,167.01,2,Asia-Pacific,Debit Card
+10318,2025-04-27 02:48:34,Clothing,Sneakers,111.14,4,Latin America,PayPal
+10319,2025-04-27 13:39:46,Clothing,Jeans,69.65,2,North America,Credit Card
+10320,2025-04-27 14:47:11,Home & Kitchen,Blender,89.49,3,North America,Debit Card
+10321,2025-04-28 05:07:02,Clothing,Jeans,75.62,5,Latin America,PayPal
+10322,2025-04-28 11:22:57,Clothing,Sneakers,76.87,3,Europe,PayPal
+10323,2025-04-28 14:15:11,Clothing,Jeans,61.58,1,Europe,Credit Card
+10324,2025-04-28 21:46:42,Electronics,Smartphone,391.97,5,North America,UPI
+10325,2025-04-29 00:32:54,Electronics,Smart Watch,327.26,3,Asia-Pacific,PayPal
+10326,2025-04-29 01:52:41,Electronics,Laptop,737.54,4,Europe,UPI
+10327,2025-04-29 07:54:36,Home & Kitchen,Blender,36.76,5,Asia-Pacific,UPI
+10328,2025-04-30 00:43:46,Sports & Outdoors,Running Shoes,50.88,5,Europe,Debit Card
+10329,2025-04-30 13:03:11,Clothing,T-Shirt,17.69,2,Europe,UPI
+10330,2025-05-01 10:05:34,Clothing,Sneakers,78.35,4,Asia-Pacific,Credit Card
+10331,2025-05-01 18:42:07,Home & Kitchen,Coffee Maker,132.77,1,Latin America,Debit Card
+10332,2025-05-02 02:15:54,Clothing,T-Shirt,,3,Europe,Debit Card
+10333,2025-05-02 04:18:08,Electronics,Smartphone,578.93,2,Europe,Debit Card
+10334,2025-05-02 21:29:52,Sports & Outdoors,Dumbbells,56.12,3,Asia-Pacific,PayPal
+10335,2025-05-02 21:56:45,Beauty,Lipstick,29.34,1,Latin America,PayPal
+10336,2025-05-03 04:41:16,Clothing,Sneakers,117.89,1,Europe,UPI
+10337,2025-05-03 06:16:06,Electronics,Wireless Headphones,225.58,5,Europe,Debit Card
+10338,2025-05-03 13:38:07,Beauty,Moisturizer,30.71,1,Latin America,Debit Card
+10339,2025-05-03 15:28:56,Sports & Outdoors,Backpack,54.01,3,Europe,Credit Card
+10340,2025-05-04 14:49:15,Beauty,Lipstick,21.24,4,Latin America,UPI
+10341,2025-05-05 02:47:59,Electronics,Wireless Headphones,239.2,4,Latin America,Credit Card
+10342,2025-05-05 03:56:37,Beauty,Lipstick,14.18,5,Asia-Pacific,UPI
+10343,2025-05-05 19:01:03,Home & Kitchen,Desk Lamp,26.38,3,North America,UPI
+10344,2025-05-05 19:09:14,Beauty,Perfume,100.23,3,Latin America,PayPal
+10345,2025-05-06 07:36:09,Clothing,Socks,10.34,1,Asia-Pacific,PayPal
+10346,2025-05-06 09:01:17,Clothing,T-Shirt,31.42,3,North America,Credit Card
+10347,2025-05-06 11:48:22,Home & Kitchen,Desk Lamp,28.39,2,Europe,UPI
+10348,2025-05-06 23:29:58,Electronics,Smart Watch,234.98,1,North America,Debit Card
+10349,2025-05-07 01:59:41,Clothing,Sneakers,68.88,2,Latin America,PayPal
+10350,2025-05-07 17:04:12,Sports & Outdoors,Water Bottle,12.46,5,Latin America,Debit Card
+10351,2025-05-07 17:20:52,Clothing,Socks,14.37,4,Latin America,Credit Card
+10352,2025-05-08 04:08:26,Clothing,Socks,11.4,5,Latin America,PayPal
+10353,2025-05-08 18:20:04,Electronics,Wireless Headphones,134.96,4,Latin America,PayPal
+10354,2025-05-08 19:24:42,Beauty,Face Wash,7.97,5,Asia-Pacific,UPI
+10355,2025-05-08 20:38:20,Clothing,T-Shirt,23.67,3,Latin America,Credit Card
+10356,2025-05-11 16:14:52,Home & Kitchen,Desk Lamp,19.45,2,Asia-Pacific,UPI
+10357,2025-05-11 21:55:29,Beauty,Face Wash,12.28,4,Europe,PayPal
+10358,2025-05-12 11:38:07,Sports & Outdoors,Dumbbells,20.27,1,Latin America,Credit Card
+10359,2025-05-12 17:39:17,Electronics,Laptop,823.13,2,Latin America,PayPal
+10360,2025-05-13 16:05:34,Sports & Outdoors,Running Shoes,118.77,1,North America,Credit Card
+10361,2025-05-14 18:36:10,Beauty,Perfume,81.66,2,Europe,PayPal
+10362,2025-05-15 00:03:15,Beauty,Shampoo,15.45,2,Latin America,Debit Card
+10363,2025-05-15 06:35:21,Beauty,Face Wash,8.58,5,Latin America,Debit Card
+10364,2025-05-16 01:35:29,Sports & Outdoors,Water Bottle,14.04,4,Europe,UPI
+10365,2025-05-16 02:03:36,Beauty,Moisturizer,21.59,4,Asia-Pacific,Debit Card
+10366,2025-05-17 11:24:30,Sports & Outdoors,Running Shoes,82.72,2,Latin America,PayPal
+10367,2025-05-17 13:39:24,Beauty,Face Wash,17.6,3,North America,PayPal
+10368,2025-05-17 17:27:26,Home & Kitchen,Blender,68.01,3,Latin America,Debit Card
+10369,2025-05-18 02:19:05,Beauty,Moisturizer,28.1,1,North America,UPI
+10370,2025-05-18 11:18:10,Sports & Outdoors,Water Bottle,14.88,1,North America,Debit Card
+10371,2025-05-18 13:28:44,Clothing,Jeans,73.45,5,Latin America,Credit Card
+10372,2025-05-18 17:22:52,Beauty,Lipstick,10.76,2,Latin America,Credit Card
+10373,2025-05-20 00:44:06,Clothing,T-Shirt,27.86,1,North America,Credit Card
+10374,2025-05-20 06:13:22,Home & Kitchen,Coffee Maker,124.09,1,Europe,Debit Card
+10375,2025-05-20 22:02:45,Electronics,Bluetooth Speaker,86.7,2,Europe,Debit Card
+10376,2025-05-21 07:47:35,Home & Kitchen,Coffee Maker,54.92,5,Latin America,Debit Card
+10377,2025-05-21 17:47:48,Beauty,Shampoo,10.23,1,Asia-Pacific,Credit Card
+10378,2025-05-21 19:41:19,Clothing,T-Shirt,31.93,5,Europe,UPI
+10379,2025-05-21 22:27:52,Clothing,T-Shirt,32.03,4,Latin America,PayPal
+10380,2025-05-22 14:35:08,Sports & Outdoors,Yoga Mat,17.26,5,Europe,Debit Card
+10381,2025-05-22 19:44:28,Clothing,T-Shirt,,3,Asia-Pacific,UPI
+10382,2025-05-23 08:34:55,Sports & Outdoors,Water Bottle,18.08,3,Latin America,PayPal
+10383,2025-05-25 03:13:38,Electronics,Smart Watch,266.9,5,Asia-Pacific,PayPal
+10384,2025-05-25 04:45:09,Beauty,Moisturizer,41.68,3,Latin America,PayPal
+10385,2025-05-25 07:10:21,Sports & Outdoors,Yoga Mat,22.93,4,Asia-Pacific,UPI
+10386,2025-05-25 23:21:23,Electronics,Bluetooth Speaker,101.78,2,Europe,UPI
+10387,2025-05-26 16:01:47,Clothing,T-Shirt,19.55,3,Europe,Credit Card
+10388,2025-05-26 20:00:30,Clothing,T-Shirt,20.43,3,Asia-Pacific,UPI
+10389,2025-05-26 20:44:54,Electronics,Bluetooth Speaker,58.04,5,Asia-Pacific,UPI
+10390,2025-05-26 23:36:15,Clothing,Socks,9.49,4,Asia-Pacific,UPI
+10391,2025-05-27 18:02:18,Electronics,Smartphone,681.44,2,Latin America,PayPal
+10392,2025-05-28 09:30:29,Sports & Outdoors,Dumbbells,32.5,5,Europe,Debit Card
+10393,2025-05-29 14:13:25,Sports & Outdoors,Water Bottle,21.74,5,Latin America,Credit Card
+10394,2025-05-29 14:35:24,Electronics,Laptop,1259.34,4,Europe,Debit Card
+10395,2025-05-29 15:01:12,Sports & Outdoors,Yoga Mat,24.49,2,North America,Debit Card
+10396,2025-05-30 06:21:11,Sports & Outdoors,Water Bottle,29.03,4,Latin America,UPI
+10397,2025-05-30 21:24:19,Sports & Outdoors,Water Bottle,19.58,2,Europe,Credit Card
+10398,2025-05-31 00:51:23,Home & Kitchen,Vacuum Cleaner,259.03,4,Europe,Debit Card
+10399,2025-05-31 04:46:47,Beauty,Lipstick,19.5,5,Latin America,Debit Card
+10400,2025-05-31 06:05:29,Clothing,Jeans,56.33,5,Latin America,Credit Card
+10401,2025-05-31 11:38:39,Home & Kitchen,Desk Lamp,29.3,1,Europe,UPI
+10402,2025-05-31 15:18:38,Sports & Outdoors,Dumbbells,62.07,3,Latin America,Debit Card
+10403,2025-05-31 19:07:27,Electronics,Laptop,1215.49,4,Asia-Pacific,PayPal
+10404,2025-05-31 20:49:54,Sports & Outdoors,Dumbbells,21.0,1,Latin America,Debit Card
+10405,2025-06-01 01:51:44,Beauty,Perfume,45.57,3,Latin America,PayPal
+10406,2025-06-01 01:56:07,Sports & Outdoors,Running Shoes,121.33,4,Latin America,UPI
+10407,2025-06-01 08:26:43,Electronics,Smartphone,757.63,2,Europe,Debit Card
+10408,2025-06-01 16:39:44,Beauty,Perfume,49.52,3,Asia-Pacific,Credit Card
+10409,2025-06-01 19:23:17,Sports & Outdoors,Running Shoes,85.73,5,North America,Credit Card
+10410,2025-06-01 23:21:23,Beauty,Perfume,52.61,1,North America,Debit Card
+10411,2025-06-02 02:51:37,Clothing,Socks,11.17,3,Asia-Pacific,UPI
+10412,2025-06-02 07:05:37,Clothing,Socks,7.85,3,Asia-Pacific,UPI
+10413,2025-06-02 09:12:35,Sports & Outdoors,Dumbbells,71.13,5,Asia-Pacific,Credit Card
+10414,2025-06-02 18:48:17,Beauty,Shampoo,15.55,4,Europe,Debit Card
+10415,2025-06-03 05:40:47,Electronics,Laptop,1110.33,2,North America,UPI
+10416,2025-06-04 04:13:34,Sports & Outdoors,Water Bottle,18.0,5,Asia-Pacific,Credit Card
+10417,2025-06-04 09:41:34,Clothing,Socks,9.14,2,Europe,PayPal
+10418,2025-06-04 12:21:18,Clothing,T-Shirt,24.02,4,North America,Debit Card
+10419,2025-06-04 18:30:25,Sports & Outdoors,Backpack,31.35,3,Latin America,PayPal
+10420,2025-06-05 04:06:09,Beauty,Face Wash,9.03,2,Europe,PayPal
+10421,2025-06-05 09:19:44,Clothing,T-Shirt,25.05,1,North America,UPI
+10422,2025-06-05 10:38:06,Beauty,Moisturizer,47.12,1,Europe,UPI
+10423,2025-06-05 10:40:28,Clothing,Sneakers,83.85,5,North America,UPI
+10424,2025-06-05 16:11:44,Clothing,T-Shirt,20.59,4,North America,Debit Card
+10425,2025-06-07 07:51:17,Home & Kitchen,Vacuum Cleaner,219.29,5,Latin America,PayPal
+10426,2025-06-07 10:13:57,Clothing,Hoodie,25.1,5,Europe,Debit Card
+10427,2025-06-07 17:04:33,Electronics,Bluetooth Speaker,108.42,5,Asia-Pacific,UPI
+10428,2025-06-07 21:12:05,Sports & Outdoors,Yoga Mat,34.84,1,Latin America,PayPal
+10429,2025-06-07 23:40:45,Sports & Outdoors,Water Bottle,13.5,1,Latin America,Debit Card
+10430,2025-06-08 01:17:22,Beauty,Lipstick,31.0,5,North America,Debit Card
+10431,2025-06-08 06:21:26,Clothing,T-Shirt,17.45,1,Asia-Pacific,Credit Card
+10432,2025-06-08 09:15:39,Electronics,Bluetooth Speaker,50.21,4,Europe,Debit Card
+10433,2025-06-08 09:47:38,Beauty,Perfume,108.84,5,Asia-Pacific,UPI
+10434,2025-06-08 20:02:41,Home & Kitchen,Blender,77.62,1,Asia-Pacific,Debit Card
+10435,2025-06-09 12:37:10,Beauty,Perfume,91.79,2,Asia-Pacific,PayPal
+10436,2025-06-09 20:12:06,Beauty,Lipstick,20.6,5,Asia-Pacific,Debit Card
+10437,2025-06-09 20:27:04,Clothing,Socks,6.68,5,Asia-Pacific,Credit Card
+10438,2025-06-10 07:00:14,Home & Kitchen,Air Fryer,138.23,4,North America,PayPal
+10439,2025-06-10 09:08:21,Beauty,Lipstick,15.42,3,North America,PayPal
+10440,2025-06-10 19:18:56,Electronics,Smartphone,,3,Latin America,Credit Card
+10441,2025-06-11 05:22:45,Electronics,Bluetooth Speaker,84.2,4,North America,UPI
+10442,2025-06-11 09:49:08,Sports & Outdoors,Backpack,32.22,4,Latin America,PayPal
+10443,2025-06-11 20:27:48,Home & Kitchen,Air Fryer,80.88,4,Latin America,UPI
+10444,2025-06-12 08:33:11,Home & Kitchen,Vacuum Cleaner,210.78,3,Europe,PayPal
+10445,2025-06-12 12:12:59,Sports & Outdoors,Yoga Mat,39.69,4,Asia-Pacific,PayPal
+10446,2025-06-12 12:29:29,Beauty,Perfume,89.78,1,North America,UPI
+10447,2025-06-12 21:32:14,Home & Kitchen,Blender,51.28,5,Europe,PayPal
+10448,2025-06-12 21:44:47,Electronics,Bluetooth Speaker,91.76,5,North America,UPI
+10449,2025-06-13 09:08:15,Electronics,Smartphone,311.06,2,Latin America,Credit Card
+10450,2025-06-13 19:08:18,Clothing,Sneakers,107.31,2,North America,UPI
+10451,2025-06-14 02:24:40,Home & Kitchen,Desk Lamp,36.73,5,Asia-Pacific,Credit Card
+10452,2025-06-14 04:49:22,Beauty,Moisturizer,46.69,1,Latin America,PayPal
+10453,2025-06-14 23:51:10,Sports & Outdoors,Running Shoes,51.75,3,Latin America,UPI
+10454,2025-06-15 01:23:15,Sports & Outdoors,Running Shoes,121.01,3,Europe,PayPal
+10455,2025-06-15 15:19:07,Beauty,Perfume,75.09,1,Asia-Pacific,UPI
+10456,2025-06-15 15:33:54,Clothing,T-Shirt,17.21,3,Latin America,Credit Card
+10457,2025-06-16 06:53:24,Sports & Outdoors,Yoga Mat,30.43,4,Asia-Pacific,Credit Card
+10458,2025-06-16 12:37:25,Home & Kitchen,Vacuum Cleaner,194.19,5,North America,UPI
+10459,2025-06-16 19:25:50,Clothing,Jeans,63.48,5,Asia-Pacific,Credit Card
+10460,2025-06-16 23:11:47,Home & Kitchen,Desk Lamp,22.01,1,Latin America,PayPal
+10461,2025-06-18 00:52:22,Electronics,Bluetooth Speaker,47.11,3,Europe,PayPal
+10462,2025-06-18 06:52:13,Clothing,Jeans,,2,Latin America,Debit Card
+10463,2025-06-18 21:04:17,Sports & Outdoors,Backpack,36.35,2,Asia-Pacific,Credit Card
+10464,2025-06-19 13:23:37,Clothing,Hoodie,32.61,3,Asia-Pacific,PayPal
+10465,2025-06-19 19:11:36,Clothing,Jeans,79.71,2,Latin America,UPI
+10466,2025-06-19 19:16:49,Clothing,Jeans,48.15,1,Asia-Pacific,Credit Card
+10467,2025-06-19 22:12:59,Clothing,Hoodie,54.23,1,North America,PayPal
+10468,2025-06-20 03:38:26,Home & Kitchen,Desk Lamp,16.8,3,Latin America,Credit Card
+10469,2025-06-20 15:05:51,Electronics,Smart Watch,122.19,2,Europe,UPI
+10470,2025-06-21 10:25:34,Beauty,Face Wash,8.93,1,Latin America,PayPal
+10471,2025-06-21 11:55:27,Clothing,T-Shirt,15.92,1,North America,Debit Card
+10472,2025-06-21 19:11:06,Sports & Outdoors,Water Bottle,11.93,4,North America,Debit Card
+10473,2025-06-22 18:41:08,Clothing,T-Shirt,30.9,4,North America,Credit Card
+10474,2025-06-22 19:45:03,Sports & Outdoors,Backpack,37.17,1,North America,UPI
+10475,2025-06-23 00:24:38,Home & Kitchen,Desk Lamp,44.44,3,North America,PayPal
+10476,2025-06-23 13:56:40,Sports & Outdoors,Dumbbells,70.99,5,Europe,UPI
+10477,2025-06-24 01:31:18,Beauty,Face Wash,8.32,5,Asia-Pacific,PayPal
+10478,2025-06-24 04:28:57,Electronics,Wireless Headphones,72.01,1,North America,Credit Card
+10479,2025-06-24 06:07:16,Sports & Outdoors,Running Shoes,107.66,1,North America,PayPal
+10480,2025-06-24 21:38:20,Sports & Outdoors,Backpack,33.53,1,Latin America,UPI
+10481,2025-06-25 00:08:04,Electronics,Bluetooth Speaker,29.29,3,Europe,UPI
+10482,2025-06-25 07:54:03,Beauty,Moisturizer,42.58,4,Europe,Credit Card
+10483,2025-06-25 11:38:46,Clothing,T-Shirt,26.0,1,Asia-Pacific,UPI
+10484,2025-06-25 19:17:38,Sports & Outdoors,Backpack,52.37,1,Europe,PayPal
+10485,2025-06-25 21:07:00,Electronics,Laptop,563.11,2,Latin America,Credit Card
+10486,2025-06-26 07:40:22,Home & Kitchen,Desk Lamp,24.09,3,Latin America,PayPal
+10487,2025-06-26 08:12:33,Electronics,Laptop,841.67,1,Asia-Pacific,UPI
+10488,2025-06-26 15:18:46,Home & Kitchen,Coffee Maker,52.27,2,Latin America,Credit Card
+10489,2025-06-27 06:52:50,Beauty,Perfume,62.93,5,North America,PayPal
+10490,2025-06-27 08:37:33,Clothing,T-Shirt,19.03,1,North America,UPI
+10491,2025-06-27 20:20:31,Electronics,Smart Watch,169.93,1,Latin America,UPI
+10492,2025-06-27 21:57:48,Sports & Outdoors,Water Bottle,22.01,2,Asia-Pacific,Debit Card
+10493,2025-06-27 23:57:05,Beauty,Perfume,103.97,3,Europe,UPI
+10494,2025-06-28 00:21:03,Electronics,Smart Watch,312.86,1,Asia-Pacific,PayPal
+10495,2025-06-28 04:48:22,Sports & Outdoors,Water Bottle,20.02,5,Europe,Credit Card
+10496,2025-06-28 17:30:42,Electronics,Smartphone,381.34,1,Latin America,Debit Card
+10497,2025-06-28 18:46:26,Home & Kitchen,Blender,65.82,5,Latin America,UPI
+10498,2025-06-29 08:19:42,Electronics,Laptop,1368.06,4,North America,UPI
+10499,2025-06-29 12:01:58,Electronics,Wireless Headphones,205.91,4,Europe,UPI
+10500,2025-06-29 14:11:46,Electronics,Smart Watch,304.68,5,Asia-Pacific,PayPal
+10501,2025-06-29 19:07:22,Beauty,Face Wash,7.25,3,Latin America,Debit Card
+10502,2025-06-30 10:28:22,Electronics,Wireless Headphones,185.94,1,Asia-Pacific,PayPal
+10503,2025-07-01 18:35:28,Sports & Outdoors,Water Bottle,29.15,1,North America,Debit Card
+10504,2025-07-01 22:28:56,Home & Kitchen,Blender,66.66,4,Europe,Credit Card
+10505,2025-07-02 08:17:46,Home & Kitchen,Coffee Maker,120.52,5,Europe,PayPal
+10506,2025-07-02 18:57:04,Electronics,Bluetooth Speaker,106.2,1,Latin America,PayPal
+10507,2025-07-02 23:24:28,Beauty,Shampoo,,1,Europe,Credit Card
+10508,2025-07-03 04:33:30,Beauty,Lipstick,25.16,3,Latin America,Debit Card
+10509,2025-07-03 08:40:33,Sports & Outdoors,Running Shoes,71.99,2,North America,UPI
+10510,2025-07-03 10:21:55,Electronics,Wireless Headphones,123.72,4,Europe,Credit Card
+10511,2025-07-03 13:47:21,Home & Kitchen,Coffee Maker,133.28,4,Latin America,UPI
+10512,2025-07-04 07:04:54,Beauty,Moisturizer,17.39,2,Asia-Pacific,UPI
+10513,2025-07-04 08:16:43,Electronics,Laptop,1006.11,1,Latin America,Credit Card
+10514,2025-07-04 12:18:46,Beauty,Shampoo,9.12,3,Europe,Debit Card
+10515,2025-07-04 17:21:24,Beauty,Shampoo,21.52,3,North America,UPI
+10516,2025-07-04 18:09:37,Home & Kitchen,Desk Lamp,24.35,4,Europe,Credit Card
+10517,2025-07-06 05:56:34,Clothing,Sneakers,80.77,3,Europe,PayPal
+10518,2025-07-06 12:25:26,Sports & Outdoors,Backpack,54.8,2,Latin America,PayPal
+10519,2025-07-06 19:05:53,Sports & Outdoors,Running Shoes,46.5,1,Asia-Pacific,PayPal
+10520,2025-07-07 04:21:13,Home & Kitchen,Blender,67.26,2,Europe,Credit Card
+10521,2025-07-07 19:47:07,Beauty,Perfume,73.98,5,Asia-Pacific,PayPal
+10522,2025-07-08 05:08:50,Electronics,Bluetooth Speaker,98.08,4,Latin America,UPI
+10523,2025-07-09 00:46:04,Beauty,Moisturizer,22.41,3,Asia-Pacific,PayPal
+10524,2025-07-09 14:11:00,Home & Kitchen,Air Fryer,127.88,5,Latin America,PayPal
+10525,2025-07-09 18:32:32,Sports & Outdoors,Yoga Mat,25.76,3,North America,UPI
+10526,2025-07-10 13:43:37,Beauty,Lipstick,13.56,1,Asia-Pacific,PayPal
+10527,2025-07-10 18:27:10,Sports & Outdoors,Yoga Mat,34.57,1,Asia-Pacific,UPI
+10528,2025-07-10 19:57:49,Electronics,Wireless Headphones,77.33,1,North America,PayPal
+10529,2025-07-10 22:10:15,Sports & Outdoors,Backpack,46.63,3,Asia-Pacific,UPI
+10530,2025-07-11 00:37:21,Sports & Outdoors,Backpack,59.88,5,North America,PayPal
+10531,2025-07-11 22:54:38,Clothing,T-Shirt,17.35,1,Europe,UPI
+10532,2025-07-12 17:15:02,Clothing,Sneakers,71.44,5,Latin America,Credit Card
+10533,2025-07-13 04:31:33,Clothing,Sneakers,95.9,3,North America,UPI
+10534,2025-07-13 09:17:56,Sports & Outdoors,Water Bottle,12.61,5,Asia-Pacific,PayPal
+10535,2025-07-13 14:23:10,Home & Kitchen,Desk Lamp,27.14,3,North America,PayPal
+10536,2025-07-13 14:50:52,Sports & Outdoors,Running Shoes,75.11,3,Asia-Pacific,Debit Card
+10537,2025-07-13 18:15:25,Home & Kitchen,Air Fryer,97.27,4,Europe,UPI
+10538,2025-07-14 05:27:07,Home & Kitchen,Vacuum Cleaner,165.16,3,North America,Credit Card
+10539,2025-07-15 15:23:38,Clothing,Socks,5.11,3,Europe,UPI
+10540,2025-07-16 21:11:18,Beauty,Moisturizer,19.68,2,Latin America,UPI
+10541,2025-07-16 22:53:44,Electronics,Bluetooth Speaker,21.92,1,Asia-Pacific,Credit Card
+10542,2025-07-17 05:57:35,Clothing,Socks,12.6,4,Asia-Pacific,UPI
+10543,2025-07-17 13:27:03,Clothing,Jeans,39.48,4,Europe,Credit Card
+10544,2025-07-18 04:17:26,Beauty,Face Wash,9.37,4,Latin America,Credit Card
+10545,2025-07-18 20:48:47,Electronics,Bluetooth Speaker,103.43,2,North America,UPI
+10546,2025-07-20 04:21:46,Sports & Outdoors,Running Shoes,127.95,3,North America,UPI
+10547,2025-07-20 11:32:40,Sports & Outdoors,Water Bottle,11.29,1,Asia-Pacific,PayPal
+10548,2025-07-20 13:27:34,Clothing,Sneakers,76.0,5,Europe,PayPal
+10549,2025-07-20 17:03:10,Electronics,Smartphone,683.02,3,Europe,Debit Card
+10550,2025-07-21 09:53:09,Clothing,Socks,13.44,2,North America,Debit Card
+10551,2025-07-21 20:04:16,Home & Kitchen,Vacuum Cleaner,187.41,3,Latin America,UPI
+10552,2025-07-22 00:12:33,Clothing,Sneakers,110.53,3,Latin America,Credit Card
+10553,2025-07-22 00:41:22,Clothing,Sneakers,95.62,2,North America,Debit Card
+10554,2025-07-22 02:58:26,Sports & Outdoors,Dumbbells,40.67,4,North America,UPI
+10555,2025-07-22 10:02:12,Sports & Outdoors,Backpack,55.08,4,Europe,Debit Card
+10556,2025-07-23 07:32:44,Sports & Outdoors,Water Bottle,25.7,1,Latin America,Credit Card
+10557,2025-07-23 19:20:51,Home & Kitchen,Vacuum Cleaner,109.29,1,North America,UPI
+10558,2025-07-24 01:19:35,Sports & Outdoors,Yoga Mat,31.47,4,North America,Credit Card
+10559,2025-07-24 06:57:16,Electronics,Smartphone,781.01,5,Asia-Pacific,UPI
+10560,2025-07-24 13:06:52,Beauty,Shampoo,9.07,3,North America,Debit Card
+10561,2025-07-24 22:21:20,Electronics,Smartphone,887.77,5,North America,PayPal
+10562,2025-07-25 02:41:17,Electronics,Laptop,753.06,3,Latin America,Debit Card
+10563,2025-07-25 04:35:18,Sports & Outdoors,Running Shoes,115.14,4,Europe,Debit Card
+10564,2025-07-25 17:48:35,Beauty,Moisturizer,28.52,1,Latin America,PayPal
+10565,2025-07-25 22:56:31,Beauty,Lipstick,25.35,1,Europe,PayPal
+10566,2025-07-26 13:53:28,Beauty,Shampoo,,5,Asia-Pacific,UPI
+10567,2025-07-27 01:01:44,Home & Kitchen,Vacuum Cleaner,113.04,1,North America,UPI
+10568,2025-07-27 01:48:36,Sports & Outdoors,Backpack,42.93,4,Asia-Pacific,Credit Card
+10569,2025-07-27 13:25:49,Beauty,Face Wash,7.53,5,Europe,Credit Card
+10570,2025-07-27 17:04:46,Home & Kitchen,Coffee Maker,144.47,3,Latin America,Debit Card
+10571,2025-07-28 03:49:15,Clothing,T-Shirt,13.66,1,Latin America,PayPal
+10572,2025-07-29 04:49:52,Clothing,Hoodie,25.48,2,Asia-Pacific,Credit Card
+10573,2025-07-29 13:59:04,Home & Kitchen,Vacuum Cleaner,,1,Europe,Debit Card
+10574,2025-07-30 08:08:38,Home & Kitchen,Blender,55.03,3,Asia-Pacific,PayPal
+10575,2025-07-31 09:45:19,Sports & Outdoors,Backpack,37.24,5,Asia-Pacific,UPI
+10576,2025-07-31 15:36:46,Sports & Outdoors,Dumbbells,56.38,3,North America,Debit Card
+10577,2025-07-31 17:19:30,Clothing,Sneakers,74.84,2,Asia-Pacific,UPI
+10578,2025-08-01 08:51:36,Beauty,Moisturizer,18.44,4,North America,Credit Card
+10579,2025-08-01 12:31:01,Clothing,Jeans,31.05,1,North America,Credit Card
+10580,2025-08-01 15:15:18,Beauty,Shampoo,20.58,5,Latin America,PayPal
+10581,2025-08-01 17:42:40,Beauty,Lipstick,34.4,4,North America,Debit Card
+10582,2025-08-01 19:24:01,Sports & Outdoors,Water Bottle,10.21,3,North America,UPI
+10583,2025-08-01 23:02:59,Electronics,Smart Watch,253.75,5,Latin America,PayPal
+10584,2025-08-02 20:27:56,Electronics,Smartphone,750.09,4,Asia-Pacific,Credit Card
+10585,2025-08-03 03:27:50,Home & Kitchen,Blender,56.09,5,Europe,Credit Card
+10586,2025-08-03 14:31:50,Sports & Outdoors,Water Bottle,16.44,2,Europe,Debit Card
+10587,2025-08-03 19:55:10,Beauty,Shampoo,12.1,2,Europe,UPI
+10588,2025-08-04 01:27:49,Electronics,Laptop,1101.88,1,Asia-Pacific,Debit Card
+10589,2025-08-04 02:21:10,Beauty,Face Wash,17.12,1,North America,UPI
+10590,2025-08-04 06:07:40,Electronics,Smart Watch,139.16,2,Europe,UPI
+10591,2025-08-04 10:19:08,Electronics,Laptop,838.27,5,Asia-Pacific,Debit Card
+10592,2025-08-04 16:24:21,Electronics,Laptop,724.62,2,North America,PayPal
+10593,2025-08-04 18:05:23,Sports & Outdoors,Yoga Mat,24.4,1,Latin America,Debit Card
+10594,2025-08-05 22:05:40,Clothing,Sneakers,77.21,2,Europe,Debit Card
+10595,2025-08-05 23:15:37,Beauty,Moisturizer,48.01,2,North America,Credit Card
+10596,2025-08-06 10:04:54,Sports & Outdoors,Backpack,29.25,5,Europe,Credit Card
+10597,2025-08-06 12:45:44,Sports & Outdoors,Dumbbells,68.78,4,Europe,Debit Card
+10598,2025-08-07 11:45:42,Sports & Outdoors,Running Shoes,69.3,1,Europe,Debit Card
+10599,2025-08-07 20:02:14,Sports & Outdoors,Yoga Mat,21.46,5,North America,Credit Card
+10600,2025-08-08 15:15:34,Sports & Outdoors,Water Bottle,22.72,2,Asia-Pacific,UPI
+10601,2025-08-09 07:06:12,Home & Kitchen,Vacuum Cleaner,295.25,2,North America,Debit Card
+10602,2025-08-09 08:20:07,Beauty,Shampoo,8.75,4,Europe,PayPal
+10603,2025-08-09 09:06:13,Sports & Outdoors,Dumbbells,34.81,1,North America,PayPal
+10604,2025-08-09 20:15:23,Beauty,Shampoo,8.6,1,Latin America,PayPal
+10605,2025-08-10 12:08:37,Home & Kitchen,Blender,32.02,3,Asia-Pacific,Debit Card
+10606,2025-08-10 16:05:16,Home & Kitchen,Vacuum Cleaner,239.72,1,North America,UPI
+10607,2025-08-10 23:35:30,Beauty,Perfume,117.38,4,Latin America,UPI
+10608,2025-08-11 07:39:05,Electronics,Wireless Headphones,71.64,3,Asia-Pacific,Credit Card
+10609,2025-08-12 00:55:46,Clothing,Sneakers,101.3,3,Latin America,Debit Card
+10610,2025-08-12 01:50:05,Electronics,Wireless Headphones,199.22,2,Asia-Pacific,UPI
+10611,2025-08-12 04:16:21,Electronics,Smartphone,655.34,2,North America,Debit Card
+10612,2025-08-12 10:05:13,Electronics,Wireless Headphones,71.83,1,Latin America,Credit Card
+10613,2025-08-12 21:03:56,Sports & Outdoors,Backpack,47.27,3,Europe,Credit Card
+10614,2025-08-13 02:01:33,Home & Kitchen,Vacuum Cleaner,115.22,2,Latin America,Credit Card
+10615,2025-08-13 08:02:23,Electronics,Laptop,1058.04,4,Asia-Pacific,PayPal
+10616,2025-08-13 11:53:58,Home & Kitchen,Coffee Maker,143.84,2,North America,Debit Card
+10617,2025-08-13 14:36:29,Beauty,Perfume,119.39,2,Asia-Pacific,Credit Card
+10618,2025-08-14 02:46:18,Clothing,Hoodie,41.06,3,Latin America,Debit Card
+10619,2025-08-14 10:58:39,Beauty,Moisturizer,38.01,3,Latin America,PayPal
+10620,2025-08-14 12:45:01,Beauty,Lipstick,23.88,5,Europe,PayPal
+10621,2025-08-14 15:00:42,Sports & Outdoors,Dumbbells,30.34,4,North America,Credit Card
+10622,2025-08-14 17:04:50,Clothing,T-Shirt,20.63,3,North America,Credit Card
+10623,2025-08-14 17:56:20,Beauty,Lipstick,23.86,1,Latin America,UPI
+10624,2025-08-15 02:36:22,Beauty,Moisturizer,41.63,4,North America,Debit Card
+10625,2025-08-15 03:27:38,Clothing,Sneakers,102.2,4,Europe,Credit Card
+10626,2025-08-15 05:01:13,Clothing,T-Shirt,34.04,3,Asia-Pacific,UPI
+10627,2025-08-15 14:09:50,Beauty,Lipstick,26.96,4,North America,Debit Card
+10628,2025-08-16 03:27:35,Clothing,Hoodie,58.68,3,Latin America,Credit Card
+10629,2025-08-16 16:32:03,Beauty,Perfume,119.73,2,Asia-Pacific,UPI
+10630,2025-08-17 08:21:09,Beauty,Shampoo,13.4,5,Asia-Pacific,UPI
+10631,2025-08-17 17:48:04,Sports & Outdoors,Backpack,50.27,2,Europe,Debit Card
+10632,2025-08-18 02:31:21,Electronics,Wireless Headphones,68.94,3,Latin America,UPI
+10633,2025-08-18 04:17:42,Beauty,Face Wash,7.02,3,North America,Debit Card
+10634,2025-08-18 21:32:41,Home & Kitchen,Vacuum Cleaner,86.4,2,Latin America,Debit Card
+10635,2025-08-18 23:55:26,Electronics,Smart Watch,145.33,1,Asia-Pacific,Debit Card
+10636,2025-08-19 01:49:49,Electronics,Bluetooth Speaker,29.3,1,Latin America,PayPal
+10637,2025-08-19 06:57:08,Electronics,Smart Watch,227.53,1,North America,UPI
+10638,2025-08-19 14:17:39,Sports & Outdoors,Dumbbells,23.57,3,North America,Debit Card
+10639,2025-08-20 04:18:35,Beauty,Moisturizer,34.65,4,Europe,Credit Card
+10640,2025-08-20 10:40:14,Sports & Outdoors,Backpack,26.85,3,North America,PayPal
+10641,2025-08-20 11:20:34,Beauty,Moisturizer,35.98,4,North America,PayPal
+10642,2025-08-20 13:42:41,Sports & Outdoors,Dumbbells,34.84,2,Latin America,UPI
+10643,2025-08-21 02:57:58,Sports & Outdoors,Backpack,36.27,5,Latin America,Debit Card
+10644,2025-08-21 08:31:29,Home & Kitchen,Air Fryer,65.27,4,Asia-Pacific,UPI
+10645,2025-08-21 14:22:39,Sports & Outdoors,Running Shoes,108.4,1,Europe,PayPal
+10646,2025-08-22 05:02:01,Clothing,Jeans,65.38,3,Latin America,Debit Card
+10647,2025-08-22 05:46:31,Home & Kitchen,Desk Lamp,30.52,2,North America,Credit Card
+10648,2025-08-22 09:26:46,Sports & Outdoors,Running Shoes,57.53,1,Asia-Pacific,Debit Card
+10649,2025-08-22 16:01:03,Electronics,Smartphone,603.38,2,Latin America,PayPal
+10650,2025-08-22 17:04:49,Clothing,Jeans,48.57,5,Europe,Credit Card
+10651,2025-08-22 17:20:19,Clothing,T-Shirt,25.76,3,Europe,Debit Card
+10652,2025-08-23 10:54:40,Clothing,Hoodie,55.66,3,Asia-Pacific,Credit Card
+10653,2025-08-23 12:06:34,Home & Kitchen,Coffee Maker,170.64,5,Asia-Pacific,Credit Card
+10654,2025-08-24 23:59:39,Sports & Outdoors,Running Shoes,59.75,3,Asia-Pacific,PayPal
+10655,2025-08-25 00:40:06,Sports & Outdoors,Backpack,42.37,4,Asia-Pacific,Credit Card
+10656,2025-08-25 05:49:59,Electronics,Wireless Headphones,184.04,2,Asia-Pacific,UPI
+10657,2025-08-25 17:11:05,Electronics,Smart Watch,195.96,1,North America,PayPal
+10658,2025-08-26 02:23:37,Clothing,T-Shirt,33.86,5,North America,UPI
+10659,2025-08-26 04:40:50,Electronics,Bluetooth Speaker,38.45,4,Latin America,Credit Card
+10660,2025-08-26 07:12:26,Home & Kitchen,Vacuum Cleaner,295.52,1,Europe,UPI
+10661,2025-08-26 22:04:20,Sports & Outdoors,Dumbbells,21.44,1,North America,Debit Card
+10662,2025-08-27 09:48:37,Clothing,T-Shirt,25.47,5,North America,Credit Card
+10663,2025-08-27 21:09:39,Electronics,Bluetooth Speaker,89.77,4,North America,Debit Card
+10664,2025-08-28 03:16:31,Home & Kitchen,Air Fryer,86.89,1,Latin America,UPI
+10665,2025-08-28 07:21:44,Home & Kitchen,Vacuum Cleaner,92.35,1,Asia-Pacific,Debit Card
+10666,2025-08-28 11:11:25,Electronics,Wireless Headphones,130.23,4,Latin America,Credit Card
+10667,2025-08-28 19:44:15,Sports & Outdoors,Dumbbells,40.73,3,Europe,Debit Card
+10668,2025-08-30 09:53:26,Electronics,Bluetooth Speaker,68.09,1,Europe,UPI
+10669,2025-08-31 10:19:49,Clothing,Socks,9.58,2,Europe,UPI
+10670,2025-09-01 03:07:24,Electronics,Bluetooth Speaker,90.6,4,Europe,UPI
+10671,2025-09-01 12:34:48,Home & Kitchen,Blender,30.24,1,North America,Credit Card
+10672,2025-09-01 13:26:55,Electronics,Laptop,1409.39,5,North America,UPI
+10673,2025-09-01 18:14:40,Sports & Outdoors,Yoga Mat,15.18,2,Latin America,Credit Card
+10674,2025-09-01 22:36:32,Beauty,Lipstick,13.97,1,Asia-Pacific,Debit Card
+10675,2025-09-02 01:05:23,Electronics,Smart Watch,132.84,2,Europe,UPI
+10676,2025-09-02 07:23:08,Sports & Outdoors,Yoga Mat,33.78,2,Latin America,Debit Card
+10677,2025-09-02 12:24:01,Sports & Outdoors,Yoga Mat,38.92,3,North America,PayPal
+10678,2025-09-03 01:30:24,Home & Kitchen,Desk Lamp,16.34,2,North America,Debit Card
+10679,2025-09-03 04:57:04,Sports & Outdoors,Backpack,34.65,3,Asia-Pacific,PayPal
+10680,2025-09-03 06:47:35,Sports & Outdoors,Backpack,52.55,4,Asia-Pacific,Debit Card
+10681,2025-09-03 22:12:52,Sports & Outdoors,Water Bottle,15.44,3,Asia-Pacific,Credit Card
+10682,2025-09-04 06:25:44,Sports & Outdoors,Water Bottle,26.9,5,Latin America,Debit Card
+10683,2025-09-05 01:24:48,Clothing,Sneakers,60.95,1,North America,Credit Card
+10684,2025-09-05 10:28:54,Clothing,Sneakers,52.35,4,North America,Credit Card
+10685,2025-09-06 07:15:19,Home & Kitchen,Desk Lamp,33.59,4,Asia-Pacific,UPI
+10686,2025-09-06 12:46:51,Electronics,Wireless Headphones,69.24,5,Europe,Credit Card
+10687,2025-09-06 17:14:13,Sports & Outdoors,Backpack,36.03,3,Asia-Pacific,PayPal
+10688,2025-09-06 23:45:40,Electronics,Wireless Headphones,112.94,1,Latin America,UPI
+10689,2025-09-08 09:20:52,Electronics,Laptop,1232.45,3,Asia-Pacific,UPI
+10690,2025-09-08 17:05:15,Home & Kitchen,Air Fryer,146.71,2,Asia-Pacific,Debit Card
+10691,2025-09-09 14:26:28,Sports & Outdoors,Running Shoes,49.44,3,Latin America,Credit Card
+10692,2025-09-09 15:29:24,Sports & Outdoors,Backpack,52.57,4,Asia-Pacific,Credit Card
+10693,2025-09-10 14:57:21,Beauty,Lipstick,22.36,1,North America,PayPal
+10694,2025-09-11 05:39:43,Electronics,Bluetooth Speaker,45.65,3,Europe,Debit Card
+10695,2025-09-11 12:35:35,Electronics,Wireless Headphones,192.28,1,Asia-Pacific,Debit Card
+10696,2025-09-11 18:11:57,Clothing,Socks,10.65,1,Latin America,UPI
+10697,2025-09-11 22:06:01,Beauty,Perfume,68.15,2,Europe,UPI
+10698,2025-09-12 16:25:57,Clothing,Socks,11.09,2,Latin America,UPI
+10699,2025-09-13 00:43:22,Clothing,T-Shirt,16.21,4,Europe,PayPal
+10700,2025-09-13 03:56:17,Clothing,T-Shirt,15.48,5,Europe,PayPal
+10701,2025-09-13 11:49:16,Home & Kitchen,Desk Lamp,27.54,1,Asia-Pacific,UPI
+10702,2025-09-14 01:15:24,Home & Kitchen,Coffee Maker,159.09,5,North America,Debit Card
+10703,2025-09-14 07:58:55,Clothing,T-Shirt,24.04,4,Asia-Pacific,PayPal
+10704,2025-09-14 20:17:25,Beauty,Face Wash,9.5,1,Latin America,Debit Card
+10705,2025-09-15 05:31:39,Electronics,Smart Watch,280.7,1,Latin America,Debit Card
+10706,2025-09-16 00:22:24,Beauty,Lipstick,29.79,5,Europe,Credit Card
+10707,2025-09-16 05:41:04,Sports & Outdoors,Yoga Mat,28.59,3,Europe,UPI
+10708,2025-09-16 15:35:06,Home & Kitchen,Blender,56.51,2,North America,Credit Card
+10709,2025-09-16 20:29:33,Electronics,Bluetooth Speaker,34.1,3,Asia-Pacific,UPI
+10710,2025-09-16 21:10:56,Electronics,Smartphone,767.65,5,Latin America,UPI
+10711,2025-09-18 02:58:14,Sports & Outdoors,Water Bottle,27.24,2,Europe,Debit Card
+10712,2025-09-18 09:24:49,Sports & Outdoors,Dumbbells,55.8,3,North America,UPI
+10713,2025-09-19 02:02:50,Clothing,Sneakers,54.36,2,Latin America,Debit Card
+10714,2025-09-19 06:58:09,Home & Kitchen,Desk Lamp,25.68,1,Europe,Debit Card
+10715,2025-09-19 17:03:47,Home & Kitchen,Air Fryer,64.68,3,Latin America,UPI
+10716,2025-09-19 22:15:10,Beauty,Lipstick,15.03,2,North America,Debit Card
+10717,2025-09-20 04:49:00,Clothing,Socks,6.65,2,North America,Debit Card
+10718,2025-09-20 08:07:48,Clothing,Sneakers,102.97,2,Latin America,Debit Card
+10719,2025-09-20 09:50:54,Clothing,Socks,11.6,3,Asia-Pacific,PayPal
+10720,2025-09-20 10:18:57,Clothing,Sneakers,110.94,4,Latin America,Debit Card
+10721,2025-09-20 12:23:50,Home & Kitchen,Air Fryer,145.2,3,Europe,PayPal
+10722,2025-09-21 04:33:49,Home & Kitchen,Blender,73.8,5,Asia-Pacific,PayPal
+10723,2025-09-21 19:26:04,Clothing,T-Shirt,12.62,3,Europe,Debit Card
+10724,2025-09-21 20:33:46,Beauty,Lipstick,12.35,2,Latin America,Debit Card
+10725,2025-09-21 23:30:29,Electronics,Wireless Headphones,230.94,1,Asia-Pacific,PayPal
+10726,2025-09-22 02:25:00,Electronics,Smartphone,573.12,3,Europe,PayPal
+10727,2025-09-23 18:16:02,Beauty,Perfume,52.91,3,Latin America,Debit Card
+10728,2025-09-23 20:26:13,Clothing,Sneakers,81.62,2,Latin America,Debit Card
+10729,2025-09-24 13:48:23,Home & Kitchen,Air Fryer,94.24,1,Asia-Pacific,UPI
+10730,2025-09-25 00:12:53,Electronics,Wireless Headphones,132.63,1,Latin America,PayPal
+10731,2025-09-25 05:46:35,Sports & Outdoors,Dumbbells,31.21,5,North America,PayPal
+10732,2025-09-25 08:55:02,Sports & Outdoors,Water Bottle,11.88,3,Europe,UPI
+10733,2025-09-25 09:12:54,Beauty,Shampoo,19.1,1,Europe,PayPal
+10734,2025-09-26 02:46:14,Clothing,Sneakers,69.35,1,Latin America,Credit Card
+10735,2025-09-26 05:41:53,Electronics,Smartphone,576.78,4,Latin America,PayPal
+10736,2025-09-26 05:48:41,Clothing,Jeans,37.9,4,North America,UPI
+10737,2025-09-27 01:59:06,Electronics,Smart Watch,239.46,1,Asia-Pacific,Credit Card
+10738,2025-09-27 05:54:47,Beauty,Moisturizer,26.09,5,Latin America,Debit Card
+10739,2025-09-28 12:04:20,Beauty,Perfume,72.23,1,Latin America,UPI
+10740,2025-09-28 23:57:30,Sports & Outdoors,Dumbbells,35.23,2,Latin America,UPI
+10741,2025-09-30 01:53:55,Clothing,T-Shirt,25.76,3,Latin America,Debit Card
+10742,2025-09-30 02:14:42,Sports & Outdoors,Running Shoes,107.27,5,Europe,UPI
+10743,2025-09-30 04:58:35,Clothing,Hoodie,37.53,2,Latin America,PayPal
+10744,2025-09-30 15:15:35,Sports & Outdoors,Dumbbells,68.53,5,Europe,Debit Card
+10745,2025-10-01 01:11:41,Home & Kitchen,Desk Lamp,37.19,2,Latin America,UPI
+10746,2025-10-01 04:21:43,Home & Kitchen,Coffee Maker,98.49,3,Asia-Pacific,Debit Card
+10747,2025-10-01 15:11:40,Home & Kitchen,Vacuum Cleaner,226.94,3,North America,Debit Card
+10748,2025-10-01 17:06:30,Home & Kitchen,Vacuum Cleaner,151.06,4,Asia-Pacific,Debit Card
+10749,2025-10-02 10:34:06,Electronics,Smart Watch,320.48,2,Latin America,Credit Card
+10750,2025-10-02 10:50:42,Home & Kitchen,Air Fryer,74.6,4,Latin America,UPI
+10751,2025-10-02 17:42:41,Beauty,Perfume,96.51,2,Latin America,Credit Card
+10752,2025-10-03 07:10:58,Beauty,Perfume,84.55,4,Asia-Pacific,UPI
+10753,2025-10-03 08:48:47,Electronics,Smartphone,875.25,3,Latin America,PayPal
+10754,2025-10-03 20:33:20,Home & Kitchen,Blender,30.16,5,Asia-Pacific,PayPal
+10755,2025-10-04 08:15:33,Home & Kitchen,Vacuum Cleaner,294.16,4,Europe,PayPal
+10756,2025-10-04 19:19:56,Home & Kitchen,Desk Lamp,40.75,2,North America,UPI
+10757,2025-10-04 19:37:41,Sports & Outdoors,Backpack,57.14,2,North America,Debit Card
+10758,2025-10-04 19:53:18,Clothing,Hoodie,55.38,3,Asia-Pacific,Debit Card
+10759,2025-10-05 02:58:12,Sports & Outdoors,Yoga Mat,26.78,2,Europe,Credit Card
+10760,2025-10-05 20:20:56,Clothing,Sneakers,82.15,1,Asia-Pacific,Credit Card
+10761,2025-10-05 22:42:06,Home & Kitchen,Vacuum Cleaner,135.95,5,Europe,PayPal
+10762,2025-10-05 22:57:21,Home & Kitchen,Air Fryer,139.18,4,Latin America,Credit Card
+10763,2025-10-06 08:59:00,Sports & Outdoors,Water Bottle,14.89,5,Europe,UPI
+10764,2025-10-06 20:39:35,Sports & Outdoors,Backpack,53.91,3,Europe,UPI
+10765,2025-10-07 10:05:48,Clothing,T-Shirt,17.52,4,Europe,Credit Card
+10766,2025-10-07 12:20:17,Beauty,Shampoo,20.68,4,North America,Credit Card
+10767,2025-10-07 18:58:01,Clothing,Hoodie,43.01,1,Europe,Credit Card
+10768,2025-10-07 20:39:07,Sports & Outdoors,Water Bottle,22.28,3,Latin America,Credit Card
+10769,2025-10-08 07:42:06,Sports & Outdoors,Yoga Mat,36.04,2,Latin America,PayPal
+10770,2025-10-09 08:39:27,Electronics,Wireless Headphones,217.18,1,Latin America,PayPal
+10771,2025-10-09 11:15:30,Sports & Outdoors,Dumbbells,54.88,1,Europe,Credit Card
+10772,2025-10-09 18:42:34,Electronics,Smart Watch,284.82,5,Asia-Pacific,UPI
+10773,2025-10-09 21:31:45,Beauty,Moisturizer,26.38,5,Asia-Pacific,PayPal
+10774,2025-10-10 04:04:18,Clothing,Sneakers,97.72,5,Latin America,UPI
+10775,2025-10-10 14:20:30,Clothing,T-Shirt,27.07,1,North America,Debit Card
+10776,2025-10-10 16:24:14,Electronics,Smartphone,885.09,2,Asia-Pacific,UPI
+10777,2025-10-11 04:28:51,Clothing,Hoodie,52.77,4,Europe,Credit Card
+10778,2025-10-11 05:48:03,Sports & Outdoors,Yoga Mat,20.39,5,Asia-Pacific,Debit Card
+10779,2025-10-11 12:21:10,Home & Kitchen,Vacuum Cleaner,87.3,2,Latin America,PayPal
+10780,2025-10-11 19:48:05,Electronics,Bluetooth Speaker,60.83,3,North America,PayPal
+10781,2025-10-12 05:02:08,Clothing,Sneakers,115.68,5,Asia-Pacific,Debit Card
+10782,2025-10-12 05:10:24,Electronics,Smart Watch,158.19,4,Asia-Pacific,UPI
+10783,2025-10-13 12:30:00,Electronics,Smartphone,851.12,3,Latin America,PayPal
+10784,2025-10-13 22:25:48,Home & Kitchen,Vacuum Cleaner,277.75,3,North America,Credit Card
+10785,2025-10-15 00:47:13,Sports & Outdoors,Dumbbells,69.9,4,North America,Debit Card
+10786,2025-10-15 08:39:39,Electronics,Wireless Headphones,40.04,5,Latin America,Credit Card
+10787,2025-10-15 21:18:33,Clothing,Hoodie,29.44,1,Europe,Debit Card
+10788,2025-10-16 02:07:45,Beauty,Shampoo,13.34,4,Asia-Pacific,PayPal
+10789,2025-10-16 19:42:54,Electronics,Wireless Headphones,126.68,4,Europe,UPI
+10790,2025-10-17 12:58:51,Electronics,Wireless Headphones,128.74,4,Asia-Pacific,Debit Card
+10791,2025-10-18 17:13:27,Home & Kitchen,Coffee Maker,99.0,3,Asia-Pacific,Debit Card
+10792,2025-10-18 22:14:03,Sports & Outdoors,Water Bottle,29.32,2,Europe,Credit Card
+10793,2025-10-19 02:03:38,Beauty,Lipstick,17.31,1,Latin America,PayPal
+10794,2025-10-20 06:50:17,Clothing,Hoodie,58.04,5,Latin America,Credit Card
+10795,2025-10-20 07:56:27,Beauty,Perfume,105.37,5,Asia-Pacific,PayPal
+10796,2025-10-21 01:26:00,Clothing,Sneakers,118.73,2,Latin America,Credit Card
+10797,2025-10-21 15:47:55,Sports & Outdoors,Yoga Mat,22.62,4,Asia-Pacific,Debit Card
+10798,2025-10-23 16:50:35,Clothing,T-Shirt,18.47,1,Latin America,Credit Card
+10799,2025-10-23 18:13:17,Home & Kitchen,Desk Lamp,18.38,5,Asia-Pacific,UPI
+10800,2025-10-23 23:31:48,Home & Kitchen,Vacuum Cleaner,198.95,5,Latin America,PayPal
+10801,2025-10-24 00:27:30,Home & Kitchen,Coffee Maker,73.87,4,North America,PayPal
+10802,2025-10-24 16:13:39,Home & Kitchen,Coffee Maker,,2,Europe,Debit Card
+10803,2025-10-24 18:04:40,Beauty,Lipstick,30.61,1,North America,PayPal
+10804,2025-10-24 19:56:14,Sports & Outdoors,Running Shoes,70.27,2,Europe,UPI
+10805,2025-10-26 00:55:42,Clothing,Hoodie,54.21,2,Europe,Credit Card
+10806,2025-10-26 15:35:33,Clothing,T-Shirt,13.11,1,Asia-Pacific,Debit Card
+10807,2025-10-27 22:16:12,Home & Kitchen,Desk Lamp,41.32,1,Europe,UPI
+10808,2025-10-28 12:53:51,Home & Kitchen,Blender,68.41,5,North America,PayPal
+10809,2025-10-28 13:14:02,Electronics,Smartphone,991.33,5,North America,PayPal
+10810,2025-10-28 17:29:50,Sports & Outdoors,Running Shoes,116.24,1,Latin America,UPI
+10811,2025-10-28 20:37:15,Beauty,Shampoo,16.16,3,North America,Credit Card
+10812,2025-10-29 10:19:35,Clothing,Jeans,58.67,5,Latin America,Credit Card
+10813,2025-10-29 15:03:45,Electronics,Bluetooth Speaker,26.36,3,Europe,Debit Card
+10814,2025-10-29 17:55:36,Electronics,Smart Watch,155.06,1,North America,PayPal
+10815,2025-10-29 22:43:45,Clothing,Sneakers,58.05,5,Europe,UPI
+10816,2025-10-29 22:44:10,Beauty,Face Wash,12.78,2,North America,Credit Card
+10817,2025-10-30 10:55:49,Electronics,Smartphone,767.77,1,North America,Debit Card
+10818,2025-10-31 01:08:41,Electronics,Smartphone,345.22,4,Latin America,PayPal
+10819,2025-10-31 10:48:49,Sports & Outdoors,Yoga Mat,15.63,3,Europe,PayPal
+10820,2025-10-31 13:06:02,Beauty,Shampoo,20.75,1,North America,Debit Card
+10821,2025-11-01 17:26:50,Electronics,Smartphone,538.23,1,Asia-Pacific,Debit Card
+10822,2025-11-01 17:49:35,Beauty,Shampoo,14.21,5,Europe,Credit Card
+10823,2025-11-02 15:39:06,Clothing,Socks,,5,Europe,UPI
+10824,2025-11-02 20:53:12,Home & Kitchen,Desk Lamp,38.66,5,Europe,PayPal
+10825,2025-11-03 12:08:47,Electronics,Wireless Headphones,89.86,4,Latin America,UPI
+10826,2025-11-04 01:09:17,Sports & Outdoors,Backpack,28.65,5,Asia-Pacific,PayPal
+10827,2025-11-04 01:29:43,Clothing,Sneakers,84.14,1,Europe,PayPal
+10828,2025-11-04 09:03:23,Beauty,Shampoo,21.31,5,North America,UPI
+10829,2025-11-04 14:23:52,Clothing,Jeans,53.64,2,North America,Debit Card
+10830,2025-11-04 16:28:58,Electronics,Smartphone,653.88,5,Latin America,Credit Card
+10831,2025-11-04 16:36:31,Beauty,Lipstick,10.07,4,North America,PayPal
+10832,2025-11-04 18:46:12,Home & Kitchen,Vacuum Cleaner,183.95,2,Europe,Debit Card
+10833,2025-11-05 19:28:53,Clothing,Jeans,75.37,1,North America,PayPal
+10834,2025-11-05 22:06:24,Electronics,Wireless Headphones,98.13,1,Europe,Credit Card
+10835,2025-11-06 02:11:27,Sports & Outdoors,Yoga Mat,26.26,3,North America,PayPal
+10836,2025-11-06 14:08:45,Beauty,Face Wash,12.3,2,Asia-Pacific,Credit Card
+10837,2025-11-07 06:04:11,Clothing,Hoodie,42.9,3,Latin America,Credit Card
+10838,2025-11-07 15:02:53,Clothing,Sneakers,64.49,2,Latin America,PayPal
+10839,2025-11-07 20:13:36,Home & Kitchen,Vacuum Cleaner,198.14,2,Asia-Pacific,PayPal
+10840,2025-11-08 03:40:11,Home & Kitchen,Coffee Maker,41.07,4,Asia-Pacific,Credit Card
+10841,2025-11-08 09:01:39,Sports & Outdoors,Dumbbells,66.42,3,Latin America,Debit Card
+10842,2025-11-08 21:10:56,Sports & Outdoors,Yoga Mat,23.47,4,Asia-Pacific,UPI
+10843,2025-11-09 04:32:21,Electronics,Bluetooth Speaker,63.85,2,Europe,Credit Card
+10844,2025-11-09 08:59:11,Electronics,Laptop,793.49,1,North America,PayPal
+10845,2025-11-09 13:41:41,Sports & Outdoors,Yoga Mat,24.93,2,Latin America,PayPal
+10846,2025-11-09 14:48:21,Sports & Outdoors,Running Shoes,69.19,4,Asia-Pacific,Debit Card
+10847,2025-11-09 22:50:28,Beauty,Lipstick,12.85,3,Europe,UPI
+10848,2025-11-10 00:14:50,Home & Kitchen,Air Fryer,139.19,3,Latin America,Credit Card
+10849,2025-11-10 13:21:28,Electronics,Smartphone,320.74,4,Asia-Pacific,Credit Card
+10850,2025-11-10 14:51:37,Home & Kitchen,Air Fryer,64.04,3,Latin America,UPI
+10851,2025-11-11 01:33:56,Home & Kitchen,Air Fryer,71.83,5,Asia-Pacific,Credit Card
+10852,2025-11-11 16:53:55,Sports & Outdoors,Running Shoes,78.54,1,Latin America,UPI
+10853,2025-11-11 21:30:39,Beauty,Shampoo,18.22,1,Europe,PayPal
+10854,2025-11-12 03:45:53,Clothing,Socks,12.14,1,Europe,UPI
+10855,2025-11-12 12:28:48,Beauty,Shampoo,17.44,3,North America,Credit Card
+10856,2025-11-12 18:36:55,Beauty,Lipstick,30.59,3,Latin America,UPI
+10857,2025-11-13 14:50:26,Home & Kitchen,Desk Lamp,39.64,2,North America,Debit Card
+10858,2025-11-13 15:35:34,Beauty,Lipstick,25.91,2,Latin America,PayPal
+10859,2025-11-13 16:03:02,Electronics,Bluetooth Speaker,102.96,1,Asia-Pacific,PayPal
+10860,2025-11-13 17:54:00,Home & Kitchen,Coffee Maker,124.53,5,Asia-Pacific,UPI
+10861,2025-11-13 22:50:11,Electronics,Laptop,756.69,2,North America,Credit Card
+10862,2025-11-15 22:09:11,Clothing,Sneakers,76.87,2,Latin America,Debit Card
+10863,2025-11-16 00:14:13,Home & Kitchen,Desk Lamp,26.07,3,North America,PayPal
+10864,2025-11-16 20:28:35,Clothing,Hoodie,48.85,5,Europe,PayPal
+10865,2025-11-17 05:05:35,Home & Kitchen,Desk Lamp,42.01,1,North America,Credit Card
+10866,2025-11-17 09:51:13,Sports & Outdoors,Backpack,27.81,2,North America,Credit Card
+10867,2025-11-17 12:25:39,Beauty,Lipstick,33.54,5,Asia-Pacific,Debit Card
+10868,2025-11-17 12:51:38,Sports & Outdoors,Running Shoes,102.69,5,North America,UPI
+10869,2025-11-18 08:16:49,Clothing,Jeans,74.4,1,Latin America,Credit Card
+10870,2025-11-18 10:47:25,Beauty,Face Wash,7.11,5,Asia-Pacific,UPI
+10871,2025-11-19 17:28:36,Home & Kitchen,Blender,34.03,5,North America,Debit Card
+10872,2025-11-20 15:06:30,Beauty,Lipstick,25.31,5,Europe,UPI
+10873,2025-11-20 15:22:53,Electronics,Smart Watch,142.96,2,North America,PayPal
+10874,2025-11-20 23:34:51,Beauty,Perfume,100.57,1,North America,UPI
+10875,2025-11-21 00:45:38,Electronics,Bluetooth Speaker,26.64,5,North America,Debit Card
+10876,2025-11-21 02:10:47,Beauty,Moisturizer,15.41,5,Asia-Pacific,Debit Card
+10877,2025-11-21 05:49:52,Electronics,Smart Watch,173.76,2,Latin America,Debit Card
+10878,2025-11-21 11:35:54,Clothing,T-Shirt,13.94,1,Europe,UPI
+10879,2025-11-21 13:47:52,Sports & Outdoors,Water Bottle,28.2,3,North America,PayPal
+10880,2025-11-21 22:51:50,Home & Kitchen,Coffee Maker,70.25,2,Latin America,Credit Card
+10881,2025-11-22 08:35:05,Beauty,Lipstick,28.23,1,Latin America,PayPal
+10882,2025-11-23 08:40:54,Sports & Outdoors,Yoga Mat,16.68,5,Asia-Pacific,UPI
+10883,2025-11-23 12:48:16,Home & Kitchen,Vacuum Cleaner,232.35,1,Europe,UPI
+10884,2025-11-23 22:55:52,Home & Kitchen,Blender,51.25,1,Asia-Pacific,Credit Card
+10885,2025-11-24 18:19:47,Electronics,Bluetooth Speaker,47.54,1,Latin America,UPI
+10886,2025-11-24 22:15:50,Clothing,Socks,13.62,3,Latin America,Debit Card
+10887,2025-11-25 04:34:42,Clothing,Sneakers,65.84,1,Latin America,Debit Card
+10888,2025-11-25 07:13:06,Sports & Outdoors,Dumbbells,44.76,3,Asia-Pacific,Debit Card
+10889,2025-11-25 21:47:34,Clothing,Sneakers,114.16,5,Europe,Debit Card
+10890,2025-11-26 02:42:01,Beauty,Perfume,88.66,3,North America,Debit Card
+10891,2025-11-26 03:52:55,Clothing,Jeans,48.5,5,Asia-Pacific,UPI
+10892,2025-11-26 07:53:01,Sports & Outdoors,Backpack,38.75,5,Latin America,Credit Card
+10893,2025-11-26 12:35:31,Clothing,Jeans,38.34,3,Asia-Pacific,Credit Card
+10894,2025-11-27 10:26:01,Beauty,Face Wash,14.1,2,Latin America,Debit Card
+10895,2025-11-27 18:00:55,Electronics,Bluetooth Speaker,109.01,4,North America,UPI
+10896,2025-11-27 18:02:01,Sports & Outdoors,Yoga Mat,,1,North America,PayPal
+10897,2025-11-27 23:56:02,Electronics,Wireless Headphones,45.34,4,Europe,PayPal
+10898,2025-11-28 02:29:42,Electronics,Smart Watch,194.73,1,Latin America,UPI
+10899,2025-11-28 05:07:05,Electronics,Wireless Headphones,111.53,1,Europe,Debit Card
+10900,2025-11-28 06:30:24,Home & Kitchen,Air Fryer,96.87,5,Europe,Credit Card
+10901,2025-11-28 08:52:28,Home & Kitchen,Coffee Maker,54.18,1,North America,UPI
+10902,2025-11-28 13:07:03,Electronics,Bluetooth Speaker,73.11,1,Asia-Pacific,PayPal
+10903,2025-11-29 05:36:36,Sports & Outdoors,Backpack,45.31,3,Asia-Pacific,PayPal
+10904,2025-11-29 07:35:17,Beauty,Lipstick,12.63,4,Europe,PayPal
+10905,2025-11-29 09:46:48,Beauty,Lipstick,13.51,3,North America,Debit Card
+10906,2025-11-30 04:46:05,Clothing,Socks,7.28,1,Latin America,PayPal
+10907,2025-12-01 01:26:08,Sports & Outdoors,Dumbbells,49.26,5,Asia-Pacific,UPI
+10908,2025-12-01 08:05:46,Home & Kitchen,Vacuum Cleaner,164.53,3,Europe,UPI
+10909,2025-12-01 15:19:46,Electronics,Wireless Headphones,83.86,3,Asia-Pacific,PayPal
+10910,2025-12-01 22:18:32,Clothing,Hoodie,40.52,2,Asia-Pacific,UPI
+10911,2025-12-02 22:42:53,Beauty,Moisturizer,28.84,1,Latin America,PayPal
+10912,2025-12-03 00:33:29,Home & Kitchen,Air Fryer,73.24,5,North America,PayPal
+10913,2025-12-03 00:44:23,Home & Kitchen,Vacuum Cleaner,143.63,3,Latin America,Credit Card
+10914,2025-12-03 01:51:04,Electronics,Bluetooth Speaker,103.55,3,North America,Debit Card
+10915,2025-12-03 16:03:24,Beauty,Face Wash,17.52,5,Asia-Pacific,Debit Card
+10916,2025-12-03 17:11:13,Sports & Outdoors,Running Shoes,85.29,1,Europe,Credit Card
+10917,2025-12-03 18:54:07,Home & Kitchen,Desk Lamp,44.85,2,Latin America,Credit Card
+10918,2025-12-03 19:04:17,Electronics,Smartphone,987.83,3,North America,Debit Card
+10919,2025-12-03 21:30:57,Sports & Outdoors,Running Shoes,96.58,2,Asia-Pacific,PayPal
+10920,2025-12-04 13:02:40,Beauty,Shampoo,8.43,4,North America,PayPal
+10921,2025-12-04 14:32:18,Home & Kitchen,Desk Lamp,44.4,1,North America,Debit Card
+10922,2025-12-04 20:32:23,Sports & Outdoors,Yoga Mat,28.84,4,North America,PayPal
+10923,2025-12-05 06:10:50,Sports & Outdoors,Water Bottle,13.37,4,Asia-Pacific,Credit Card
+10924,2025-12-05 07:04:18,Sports & Outdoors,Running Shoes,115.86,4,Europe,PayPal
+10925,2025-12-05 18:15:23,Home & Kitchen,Air Fryer,92.06,1,Europe,PayPal
+10926,2025-12-06 08:15:38,Home & Kitchen,Blender,41.86,1,Europe,UPI
+10927,2025-12-06 16:00:54,Clothing,Hoodie,32.09,5,North America,UPI
+10928,2025-12-06 22:35:13,Beauty,Face Wash,10.77,2,Asia-Pacific,UPI
+10929,2025-12-07 21:11:40,Electronics,Smart Watch,158.76,2,North America,PayPal
+10930,2025-12-08 01:32:00,Sports & Outdoors,Dumbbells,50.67,5,Europe,Debit Card
+10931,2025-12-08 02:05:07,Clothing,Hoodie,31.61,5,Europe,Credit Card
+10932,2025-12-08 06:32:57,Electronics,Bluetooth Speaker,64.4,4,Asia-Pacific,PayPal
+10933,2025-12-08 18:13:44,Clothing,Jeans,54.44,5,North America,Debit Card
+10934,2025-12-09 00:26:39,Home & Kitchen,Air Fryer,130.41,3,Latin America,PayPal
+10935,2025-12-09 05:12:48,Sports & Outdoors,Dumbbells,68.42,2,Latin America,Credit Card
+10936,2025-12-09 09:32:42,Electronics,Smartphone,853.97,5,Europe,PayPal
+10937,2025-12-09 12:04:05,Electronics,Wireless Headphones,82.28,3,Asia-Pacific,Credit Card
+10938,2025-12-09 19:32:29,Electronics,Bluetooth Speaker,34.8,3,North America,PayPal
+10939,2025-12-09 20:48:54,Electronics,Bluetooth Speaker,67.55,3,North America,Credit Card
+10940,2025-12-11 15:20:32,Electronics,Smart Watch,326.74,3,Europe,PayPal
+10941,2025-12-11 17:12:56,Clothing,Hoodie,61.38,4,Europe,Credit Card
+10942,2025-12-11 23:09:32,Sports & Outdoors,Dumbbells,,3,North America,UPI
+10943,2025-12-12 04:27:38,Home & Kitchen,Desk Lamp,16.14,4,North America,PayPal
+10944,2025-12-12 09:48:26,Home & Kitchen,Air Fryer,109.44,4,Europe,PayPal
+10945,2025-12-12 12:14:54,Home & Kitchen,Vacuum Cleaner,254.73,3,North America,Debit Card
+10946,2025-12-12 18:15:50,Home & Kitchen,Desk Lamp,29.0,2,Latin America,Debit Card
+10947,2025-12-14 01:11:55,Clothing,Jeans,77.2,3,Europe,Credit Card
+10948,2025-12-14 02:05:05,Beauty,Lipstick,33.73,3,North America,PayPal
+10949,2025-12-14 02:10:02,Sports & Outdoors,Water Bottle,29.62,3,Europe,Credit Card
+10950,2025-12-14 13:58:38,Electronics,Smart Watch,288.66,2,Asia-Pacific,UPI
+10951,2025-12-14 17:34:58,Beauty,Moisturizer,32.2,1,Europe,Debit Card
+10952,2025-12-14 23:59:50,Home & Kitchen,Air Fryer,78.29,1,Europe,Credit Card
+10953,2025-12-15 05:07:35,Beauty,Perfume,83.35,4,Asia-Pacific,Credit Card
+10954,2025-12-15 22:14:51,Sports & Outdoors,Yoga Mat,24.06,4,Latin America,Debit Card
+10955,2025-12-16 05:55:39,Electronics,Smartphone,905.04,2,North America,PayPal
+10956,2025-12-16 09:42:24,Electronics,Wireless Headphones,125.59,5,Asia-Pacific,Credit Card
+10957,2025-12-16 17:07:34,Sports & Outdoors,Dumbbells,53.12,1,Europe,Debit Card
+10958,2025-12-17 02:34:59,Sports & Outdoors,Backpack,53.23,4,North America,PayPal
+10959,2025-12-17 06:11:21,Home & Kitchen,Air Fryer,78.04,1,Asia-Pacific,UPI
+10960,2025-12-17 08:49:00,Electronics,Smartphone,,2,North America,Debit Card
+10961,2025-12-18 15:55:05,Beauty,Face Wash,11.83,2,North America,Credit Card
+10962,2025-12-20 01:58:52,Clothing,T-Shirt,18.86,5,Asia-Pacific,UPI
+10963,2025-12-20 08:43:21,Clothing,Hoodie,,5,North America,PayPal
+10964,2025-12-20 10:01:57,Sports & Outdoors,Dumbbells,44.66,2,Latin America,PayPal
+10965,2025-12-20 13:34:56,Home & Kitchen,Vacuum Cleaner,293.74,4,Asia-Pacific,Debit Card
+10966,2025-12-20 18:37:34,Clothing,Socks,14.26,1,Latin America,Debit Card
+10967,2025-12-20 22:17:17,Electronics,Laptop,976.84,3,Europe,Debit Card
+10968,2025-12-20 22:32:00,Sports & Outdoors,Running Shoes,47.6,5,North America,PayPal
+10969,2025-12-21 02:39:57,Beauty,Perfume,96.94,3,Europe,UPI
+10970,2025-12-21 04:18:00,Sports & Outdoors,Water Bottle,22.65,4,Europe,PayPal
+10971,2025-12-21 17:07:24,Beauty,Face Wash,10.95,5,North America,Credit Card
+10972,2025-12-21 21:43:40,Sports & Outdoors,Water Bottle,16.67,3,Asia-Pacific,PayPal
+10973,2025-12-22 04:17:04,Sports & Outdoors,Dumbbells,31.59,4,North America,Credit Card
+10974,2025-12-22 18:12:05,Sports & Outdoors,Yoga Mat,34.83,1,Europe,UPI
+10975,2025-12-22 19:33:44,Beauty,Perfume,119.84,4,Europe,Debit Card
+10976,2025-12-23 02:09:53,Beauty,Moisturizer,44.0,5,Asia-Pacific,Debit Card
+10977,2025-12-23 08:16:46,Sports & Outdoors,Dumbbells,60.58,2,North America,PayPal
+10978,2025-12-23 15:57:21,Clothing,T-Shirt,26.56,1,Europe,Debit Card
+10979,2025-12-23 17:39:08,Home & Kitchen,Vacuum Cleaner,81.25,3,Latin America,UPI
+10980,2025-12-23 20:25:44,Home & Kitchen,Vacuum Cleaner,260.82,5,Europe,Debit Card
+10981,2025-12-23 23:24:14,Home & Kitchen,Coffee Maker,147.26,2,Europe,PayPal
+10982,2025-12-24 05:31:26,Beauty,Shampoo,17.8,4,Asia-Pacific,UPI
+10983,2025-12-24 11:49:10,Beauty,Lipstick,28.08,2,Latin America,Credit Card
+10984,2025-12-24 11:54:41,Clothing,Sneakers,78.5,5,Europe,PayPal
+10985,2025-12-24 16:32:55,Home & Kitchen,Air Fryer,91.39,5,Europe,Credit Card
+10986,2025-12-24 20:39:36,Home & Kitchen,Air Fryer,116.89,2,Latin America,UPI
+10987,2025-12-25 03:03:08,Sports & Outdoors,Running Shoes,125.55,4,North America,PayPal
+10988,2025-12-25 11:17:43,Beauty,Moisturizer,15.21,2,North America,PayPal
+10989,2025-12-25 21:43:08,Home & Kitchen,Air Fryer,107.03,5,Europe,UPI
+10990,2025-12-26 21:42:02,Clothing,Jeans,33.84,5,Europe,Debit Card
+10991,2025-12-26 22:05:37,Clothing,Jeans,69.73,3,North America,PayPal
+10992,2025-12-27 01:28:30,Home & Kitchen,Desk Lamp,19.36,3,Asia-Pacific,PayPal
+10993,2025-12-27 05:32:16,Beauty,Moisturizer,29.1,1,Latin America,Credit Card
+10994,2025-12-27 20:00:07,Clothing,Sneakers,110.44,5,Latin America,Debit Card
+10995,2025-12-28 05:18:36,Sports & Outdoors,Dumbbells,64.19,3,Asia-Pacific,Credit Card
+10996,2025-12-28 07:54:56,Clothing,Hoodie,25.88,2,Asia-Pacific,Credit Card
+10997,2025-12-28 13:37:22,Electronics,Bluetooth Speaker,104.22,4,Asia-Pacific,Debit Card
+10998,2025-12-29 06:24:14,Electronics,Smartphone,747.69,2,Asia-Pacific,Debit Card
+10999,2025-12-29 06:51:13,Beauty,Face Wash,7.37,4,Asia-Pacific,UPI
+11000,2025-12-29 09:59:22,Home & Kitchen,Air Fryer,92.2,3,Asia-Pacific,Debit Card
