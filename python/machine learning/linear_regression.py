@@ -30,7 +30,7 @@ def gradient_descent(m_now, b_now, x_list, y_list, L):
 m = 0
 b = 0
 L = 0.001
-epochs = 100
+epochs = 10000
 
 for i in range(epochs):
     if i%10 == 0:
