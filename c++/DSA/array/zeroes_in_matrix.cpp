@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-void optimal(vector<vector<int>> &matrix)
+void optimal (vector<vector<int>> &matrix)
 {
     // int col = {0} -> matrix[..][j]
     // int row = {0} -> matrix[i][..]
