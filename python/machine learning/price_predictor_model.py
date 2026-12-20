@@ -95,7 +95,7 @@ xaxis = np.linspace(
 
 x_scaled = (xaxis - mean) / std
 yaxis = m * x_scaled + b
-[]]
+
 plt.scatter(data["median_income"], data["median_house_value"])
 plt.plot(xaxis, yaxis, color="red")
 plt.xlabel("Median Income")
